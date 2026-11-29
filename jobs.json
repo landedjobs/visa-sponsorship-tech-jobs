@@ -406,39 +406,6 @@
     ]
   },
   {
-    "dedupeKey": "job:a3614752-2d64-4a9a-b0aa-3b015dd462f2",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Sr Staff Engineer Software (Idira IGA)",
-    "applyUrl": "https://go.landed.jobs/iaeb5r1",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "MongoDB",
-      "Express.js",
-      "Angular",
-      "Node.js",
-      "AWS",
-      "prompt and context engineering",
-      "CI/CD pipelines",
-      "feature flagging tools",
-      "Retrieval-Augmented Generation (RAG)"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:b3ca61c5-998f-4587-a087-9c09ddb7b66f",
     "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
     "company": "Palo Alto Networks",
@@ -529,6 +496,42 @@
     ]
   },
   {
+    "dedupeKey": "job:907e7e83-24bc-4478-a75d-bad1a7448ead",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Principal Product Manager (NGFW Hardware Platform)",
+    "applyUrl": "https://go.landed.jobs/6xqou0f",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "strategy",
+      "roadmap",
+      "lifecycle execution",
+      "modular chassis platforms",
+      "PA-7500 Series",
+      "Next-Generation Firewalls (NGFW)",
+      "high-performance chassis architecture",
+      "custom silicon/ASIC acceleration",
+      "high-density interfaces (100G/400G+)",
+      "power/thermal efficiency",
+      "modular line cards",
+      "custom ASICs"
+    ],
+    "posted": "2026-11-05T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:28507430-f64d-4293-a17c-71d7262092ca",
     "companyId": "company_0804f03f56161a7ce50d4ed1f6157b51",
     "company": "Profound",
@@ -614,99 +617,6 @@
     ]
   },
   {
-    "dedupeKey": "job:13fb6432-f4ae-425b-a4b0-adeea3e755b2",
-    "companyId": "company_b43f97075dbf294f85a415c2b6472894",
-    "company": "Exa",
-    "companyDomain": "exa.ai",
-    "role": "Software Engineer, Web Crawling",
-    "applyUrl": "https://go.landed.jobs/b2kfc7w",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "web crawlers",
-      "C++",
-      "Rust",
-      "TypeScript",
-      "Playwright",
-      "CDP (Chrome DevTools Protocol)"
-    ],
-    "posted": "2026-10-29T19:03:31.394Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$2.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a5995c93-cc07-4a69-954e-2f1725750928",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Software Engineer, Privacy & Data Governance",
-    "applyUrl": "https://go.landed.jobs/qnr78ds",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "data classification tagging",
-      "retention jobs",
-      "deletion pipelines",
-      "data classifiers",
-      "policy-as-code",
-      "CI checks",
-      "pipeline enforcement",
-      "data lineage",
-      "metadata",
-      "policy-engine tooling",
-      "large-scale deletion and retention systems"
-    ],
-    "posted": "2026-10-27T18:52:00.446Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:d9aab1f2-acbe-433a-b01e-0c6857bc1894",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Security Engineer, Detection & Response",
-    "applyUrl": "https://go.landed.jobs/tne3w4t",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "Snowflake",
-      "BigQuery",
-      "Kafka"
-    ],
-    "posted": "2026-10-27T18:51:47.978Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:fa387d6f-dabc-47a6-b13f-2a7b9f1ad50f",
     "companyId": "company_39f5584208c174b16a349b5e0d753a06",
     "company": "Agave",
@@ -789,40 +699,6 @@
     ]
   },
   {
-    "dedupeKey": "job:a81f5e6a-8a2d-4a03-a3e0-48ca31039928",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Principal Application Infrastructure Engineer",
-    "applyUrl": "https://go.landed.jobs/dqgdgie",
-    "location": "Newton, MA · Mounds View, MN",
-    "locations": [
-      "Newton, MA",
-      "Mounds View, MN"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "principal",
-    "skills": [
-      "Terraform-based AWS infrastructure",
-      "CI/CD pipelines",
-      "CloudWatch",
-      "VPC networking",
-      "IAM",
-      "KMS encryption",
-      "WAF",
-      "GPU EC2 workloads",
-      "Packer AMI builds",
-      "Amazon DCV"
-    ],
-    "posted": "2026-11-05T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:3b1bd70f-93c2-402c-8804-96ef42e5b1e8",
     "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
     "company": "Prime Intellect",
@@ -855,192 +731,6 @@
     "companyBadges": [
       "$1B valuation",
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:a3d128c8-c9dd-430c-b9a0-05617bc0e1d8",
-    "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
-    "company": "Prime Intellect",
-    "companyDomain": "primeintellect.ai",
-    "role": "Member of Technical Staff - Security Eng.",
-    "applyUrl": "https://go.landed.jobs/pt4cci1",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "Linux",
-      "Kubernetes",
-      "networking",
-      "tenant isolation",
-      "security telemetry",
-      "audit trails",
-      "incident response",
-      "vulnerability prioritization and remediation",
-      "threat models",
-      "penetration tests",
-      "cloud IAM",
-      "container boundaries"
-    ],
-    "posted": "2026-10-29T12:30:58.552Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:e16a7911-2ca0-4f51-b8bd-557d3320a94f",
-    "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
-    "company": "Prime Intellect",
-    "companyDomain": "primeintellect.ai",
-    "role": "Member of Technical Staff - IT & Security Eng.",
-    "applyUrl": "https://go.landed.jobs/ehx73aq",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "managed macOS devices, identity, SaaS tools, and office networks",
-      "built useful scripts, integrations, or automations that improved IT workflows",
-      "using AI tools to build and troubleshoot"
-    ],
-    "posted": "2026-10-29T12:30:24.937Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:ca16ae2c-16e3-4d14-a8b6-59e27ad7afa7",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Principal Field Clinical Specialist - Mitral & Tricuspid - West",
-    "applyUrl": "https://go.landed.jobs/nxd42tk",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "principal",
-    "skills": [
-      "echocardiographic imaging",
-      "CT segmentation & analysis software (3Mensio or other)",
-      "trans-septal procedures including TMVR or LAAC or other adjacent therapies",
-      "coordinating multi-center trials",
-      "presenting, writing and teaching clinical and medical information"
-    ],
-    "posted": "2026-10-29T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:852bf335-9eb0-466b-8cf7-9f458686a08f",
-    "companyId": "company_39f5584208c174b16a349b5e0d753a06",
-    "company": "Agave",
-    "companyDomain": "useagave.com",
-    "role": "Engineering Manager",
-    "applyUrl": "https://go.landed.jobs/ob0rd0p",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "back-end/full-stack engineering",
-      "cloud infrastructure",
-      "AWS",
-      "distributed systems",
-      "DB performance",
-      "memory",
-      "concurrency",
-      "third-party API failures"
-    ],
-    "posted": "2026-10-28T18:13:41.476Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W22"
-    ]
-  },
-  {
-    "dedupeKey": "job:9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Principal Data Analyst - Risk Product Data",
-    "applyUrl": "https://go.landed.jobs/i4lcw9n",
-    "location": "Riverwoods, IL +3",
-    "locations": [
-      "Riverwoods, IL",
-      "Richmond, VA",
-      "McLean, VA",
-      "Plano, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "R",
-      "Spark",
-      "SQL",
-      "AWS",
-      "Agile"
-    ],
-    "posted": "2026-10-28T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:eeb343f5-3fb8-4d4c-8d36-bd8b37661214",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Senior Data Analyst - Risk Product Data",
-    "applyUrl": "https://go.landed.jobs/pb60k4a",
-    "location": "McLean, VA +2",
-    "locations": [
-      "McLean, VA",
-      "Richmond, VA",
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "R",
-      "Spark",
-      "SQL",
-      "Snowflake",
-      "AWS",
-      "Informatica DQ"
-    ],
-    "posted": "2026-10-28T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -1981,6 +1671,36 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:13fb6432-f4ae-425b-a4b0-adeea3e755b2",
+    "companyId": "company_b43f97075dbf294f85a415c2b6472894",
+    "company": "Exa",
+    "companyDomain": "exa.ai",
+    "role": "Software Engineer, Web Crawling",
+    "applyUrl": "https://go.landed.jobs/b2kfc7w",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "web crawlers",
+      "C++",
+      "Rust",
+      "TypeScript",
+      "Playwright",
+      "CDP (Chrome DevTools Protocol)"
+    ],
+    "posted": "2026-10-29T19:03:31.394Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$2.2B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:eaf5d6c5-eecd-4707-ae17-1f9b31a49cfd",
     "companyId": "company_343f98d4b36fcd1acc49929f9cdc91b5",
     "company": "Poesis AI",
@@ -2043,6 +1763,100 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:a3d128c8-c9dd-430c-b9a0-05617bc0e1d8",
+    "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
+    "company": "Prime Intellect",
+    "companyDomain": "primeintellect.ai",
+    "role": "Member of Technical Staff - Security Eng.",
+    "applyUrl": "https://go.landed.jobs/pt4cci1",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "staff",
+    "skills": [
+      "Linux",
+      "Kubernetes",
+      "networking",
+      "tenant isolation",
+      "security telemetry",
+      "audit trails",
+      "incident response",
+      "vulnerability prioritization and remediation",
+      "threat models",
+      "penetration tests",
+      "cloud IAM",
+      "container boundaries"
+    ],
+    "posted": "2026-10-29T12:30:58.552Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1B valuation",
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:e16a7911-2ca0-4f51-b8bd-557d3320a94f",
+    "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
+    "company": "Prime Intellect",
+    "companyDomain": "primeintellect.ai",
+    "role": "Member of Technical Staff - IT & Security Eng.",
+    "applyUrl": "https://go.landed.jobs/ehx73aq",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "staff",
+    "skills": [
+      "managed macOS devices, identity, SaaS tools, and office networks",
+      "built useful scripts, integrations, or automations that improved IT workflows",
+      "using AI tools to build and troubleshoot"
+    ],
+    "posted": "2026-10-29T12:30:24.937Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1B valuation",
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:852bf335-9eb0-466b-8cf7-9f458686a08f",
+    "companyId": "company_39f5584208c174b16a349b5e0d753a06",
+    "company": "Agave",
+    "companyDomain": "useagave.com",
+    "role": "Engineering Manager",
+    "applyUrl": "https://go.landed.jobs/ob0rd0p",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "back-end/full-stack engineering",
+      "cloud infrastructure",
+      "AWS",
+      "distributed systems",
+      "DB performance",
+      "memory",
+      "concurrency",
+      "third-party API failures"
+    ],
+    "posted": "2026-10-28T18:13:41.476Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W22"
+    ]
+  },
+  {
     "dedupeKey": "job:782db6d8-2293-49be-a6f2-1a01ddd12033",
     "companyId": "company_c6a7afc74a78d14738fac86da846ea23",
     "company": "Nuance Labs",
@@ -2068,6 +1882,70 @@
     "posted": "2026-10-28T17:26:11.000Z",
     "companyTier": "C",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Principal Data Analyst - Risk Product Data",
+    "applyUrl": "https://go.landed.jobs/i4lcw9n",
+    "location": "Riverwoods, IL +3",
+    "locations": [
+      "Riverwoods, IL",
+      "Richmond, VA",
+      "McLean, VA",
+      "Plano, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "R",
+      "Spark",
+      "SQL",
+      "AWS",
+      "Agile"
+    ],
+    "posted": "2026-10-28T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:eeb343f5-3fb8-4d4c-8d36-bd8b37661214",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Senior Data Analyst - Risk Product Data",
+    "applyUrl": "https://go.landed.jobs/pb60k4a",
+    "location": "McLean, VA +2",
+    "locations": [
+      "McLean, VA",
+      "Richmond, VA",
+      "Chicago, IL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "R",
+      "Spark",
+      "SQL",
+      "Snowflake",
+      "AWS",
+      "Informatica DQ"
+    ],
+    "posted": "2026-10-28T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
   },
   {
     "dedupeKey": "job:f19cdb89-c861-4f0a-aa1b-d0c8aeed3b43",
@@ -2125,6 +2003,69 @@
     "companyTier": "C",
     "companyBadges": [
       "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:a5995c93-cc07-4a69-954e-2f1725750928",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Software Engineer, Privacy & Data Governance",
+    "applyUrl": "https://go.landed.jobs/qnr78ds",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "data classification tagging",
+      "retention jobs",
+      "deletion pipelines",
+      "data classifiers",
+      "policy-as-code",
+      "CI checks",
+      "pipeline enforcement",
+      "data lineage",
+      "metadata",
+      "policy-engine tooling",
+      "large-scale deletion and retention systems"
+    ],
+    "posted": "2026-10-27T18:52:00.446Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$10B valuation",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:d9aab1f2-acbe-433a-b01e-0c6857bc1894",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Security Engineer, Detection & Response",
+    "applyUrl": "https://go.landed.jobs/tne3w4t",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "Kubernetes",
+      "Snowflake",
+      "BigQuery",
+      "Kafka"
+    ],
+    "posted": "2026-10-27T18:51:47.978Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$10B valuation",
+      "Seed"
     ]
   },
   {
@@ -2683,6 +2624,33 @@
     ]
   },
   {
+    "dedupeKey": "job:4fbe5c09-68f4-4c72-a082-e9ea00f046de",
+    "companyId": "company_0595f0929a02a285c119847c19f85395",
+    "company": "Verily",
+    "companyDomain": "verily.com",
+    "role": "Director of Solutions Engineering - Scientific and Data Solutions",
+    "applyUrl": "https://go.landed.jobs/ayxhwsl",
+    "location": "Dallas, TX",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "AI/ML techniques (LLMs, NLP, generative AI)",
+      "cloud platforms",
+      "data pipelines",
+      "enterprise integration"
+    ],
+    "posted": "2026-10-21T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$10B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:343a3224-aa43-485b-bd1e-fa4be98bb1cb",
     "companyId": "company_ef6c1c49d39b5fc6629444b2a1aebfbc",
     "company": "Multiply Labs",
@@ -2954,36 +2922,27 @@
     ]
   },
   {
-    "dedupeKey": "job:ecf4ef75-1e22-43a2-b0ff-7d018cc94fa8",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Senior Principal CIAM Architect",
-    "applyUrl": "https://go.landed.jobs/kx8wint",
-    "location": "Mounds View, MN +5",
+    "dedupeKey": "job:4cfb7760-fa2d-4f51-88ad-ff42733d6fef",
+    "companyId": "company_0ee6594dc7d90753c63daecf96d5c874",
+    "company": "interface.ai",
+    "companyDomain": "interface.ai",
+    "role": "Product Manager II",
+    "applyUrl": "https://go.landed.jobs/a3jzgkq",
+    "location": "San Francisco, CA",
     "locations": [
-      "Mounds View, MN",
-      "Irvine, CA",
-      "Jacksonville, FL",
-      "North Haven, CT",
-      "Fort Worth, TX",
-      "Lafayette, CO"
+      "San Francisco, CA"
     ],
     "remote": "",
     "region": "us",
-    "family": "software_engineering",
-    "level": "principal",
+    "family": "product_management",
+    "level": "",
     "skills": [
-      "Customer Identity and Access Management (CIAM)",
-      "Identity and Access Management (IAM)",
-      "information security engineering",
-      "cybersecurity engineering",
-      "software development"
+      "AI-native workflow"
     ],
-    "posted": "2026-10-19T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-10-16T00:56:35.889Z",
+    "companyTier": "C",
     "companyBadges": [
-      "Public"
+      "Series A"
     ]
   },
   {
@@ -3089,28 +3048,6 @@
     "companyTier": "C",
     "companyBadges": [
       "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:94ed64d3-1c4f-4786-8754-76aeddd8977e",
-    "companyId": "company_59664f992524c1a4108c269c6e58ce14",
-    "company": "ScorePlay",
-    "companyDomain": "scoreplay.io",
-    "role": "Deployment Engineer - Intern (NYC)",
-    "applyUrl": "https://go.landed.jobs/qczweqw",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-10-14T18:12:54.363Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
     ]
   },
   {
@@ -3239,7 +3176,7 @@
     "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
     "company": "Medtronic",
     "companyDomain": "medtronic.com",
-    "role": "Principal Finance Forward Deployed Engineer (FDE)",
+    "role": "Principal Finance AI & Analytics Forward Deployed Engineer (FDE)",
     "applyUrl": "https://go.landed.jobs/jukdr1v",
     "location": "Fridley, MN",
     "locations": [
@@ -3731,6 +3668,33 @@
     ]
   },
   {
+    "dedupeKey": "job:f821ff6e-7d79-4108-991b-59e6a49a6e02",
+    "companyId": "company_0595f0929a02a285c119847c19f85395",
+    "company": "Verily",
+    "companyDomain": "verily.com",
+    "role": "Senior Software Engineering Manager, Workbench Research Environment",
+    "applyUrl": "https://go.landed.jobs/r9w8bb7",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "software development methodologies",
+      "Agile development methodologies",
+      "cloud computing platforms such as GCP or AWS",
+      "continuous integration and continuous delivery (CI/CD)"
+    ],
+    "posted": "2026-10-01T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$10B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:94eea970-dd3c-4c8e-a129-a60789becc93",
     "companyId": "company_5a35cb562b98ac645569b93a408b7ace",
     "company": "Periodic Labs",
@@ -3867,277 +3831,104 @@
     ]
   },
   {
-    "dedupeKey": "job:26090fd0-195e-4064-b07f-0819501b6ba9",
-    "companyId": "company_37124c51d59fee87296956653c5ca072",
-    "company": "Blue River Technology",
-    "companyDomain": "bluerivertechnology.com",
-    "role": "Sr Product Manager, Autonomous Construction",
-    "applyUrl": "https://go.landed.jobs/v2lclmt",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:3bf430b2-8290-48e3-8bdd-410d00b4c298",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "Group Product Manager - AI Experience",
+    "applyUrl": "https://go.landed.jobs/46gyiyk",
+    "location": "🌐 Remote (Germany, Norway, Estonia +16)",
     "locations": [
-      "US",
-      "Santa Clara, CA"
+      "Germany",
+      "Norway",
+      "Estonia",
+      "Netherlands",
+      "Hungary",
+      "Portugal",
+      "Poland",
+      "Austria",
+      "Finland",
+      "Albania",
+      "Ireland",
+      "Bulgaria",
+      "Denmark",
+      "Belgium",
+      "Czechia",
+      "UK",
+      "Croatia",
+      "Spain",
+      "Greece"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "product_management",
-    "level": "senior",
+    "level": "director",
     "skills": [
-      "AI",
-      "machine learning",
-      "computer vision",
-      "robotics",
-      "SLAM",
-      "path planning"
+      "SQL"
     ],
-    "posted": "2026-09-30T00:15:12.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:64fe337e-030d-477d-b982-a3f875adc038",
-    "companyId": "company_8d562da5be5b1288ebd8e3f2c92ee3b6",
-    "company": "Dedalus Labs",
-    "companyDomain": "dedaluslabs.ai",
-    "role": "Platform Engineer",
-    "applyUrl": "https://go.landed.jobs/uozz1eh",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Go",
-      "Rust",
-      "C++",
-      "Linux debugging",
-      "API design",
-      "TypeScript",
-      "Build systems",
-      "CI/CD",
-      "Kubernetes",
-      "Terraform",
-      "observability"
-    ],
-    "posted": "2026-09-29T21:48:22.273Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "YC S25",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:adb4bd05-2789-46b7-8ffb-b77459d55422",
-    "companyId": "company_b8b9290ccc8d2a82561262ee3d3fc2d6",
-    "company": "Cedar",
-    "companyDomain": "cedar.com",
-    "role": "Group Lead Product Manager (Patient Data Platform)",
-    "applyUrl": "https://go.landed.jobs/3ru22n4",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "Patient Data Platform",
-      "data pipelines",
-      "data models",
-      "integration platforms",
-      "data governance frameworks",
-      "platform migrations",
-      "HIPAA data isolation",
-      "healthcare RCM"
-    ],
-    "posted": "2026-09-29T21:21:10.000Z",
+    "posted": "2026-11-27T16:42:03.065Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp HealthTech 50",
-      "$3.2B valuation"
+      "TrueUp Hot 200",
+      "$5.2B valuation"
     ]
   },
   {
-    "dedupeKey": "job:38a236ac-0327-4f3b-9562-eda54ccae8ed",
-    "companyId": "company_517863539252a6d42ee0a4c20ca676d6",
-    "company": "Bespoke Labs",
-    "companyDomain": "bespokelabs.ai",
-    "role": "MTS, Post-Training (Enterprise)",
-    "applyUrl": "https://go.landed.jobs/txbpuq1",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:0b248804-af30-45a9-9620-2c9e504df755",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "Senior Solutions Engineer (Remote Europe)",
+    "applyUrl": "https://go.landed.jobs/8s2pjzb",
+    "location": "🌐 Remote (Germany, Romania, Norway +29)",
     "locations": [
-      "Mountain View, CA"
+      "Berlin, Germany",
+      "Romania",
+      "Norway",
+      "Estonia",
+      "Latvia",
+      "Slovenia",
+      "Italy",
+      "Netherlands",
+      "Hungary",
+      "Moldova",
+      "Kosovo",
+      "Portugal",
+      "France",
+      "Poland",
+      "Serbia",
+      "Germany",
+      "Austria",
+      "Finland",
+      "Montenegro",
+      "Albania",
+      "Lithuania",
+      "Slovakia",
+      "Ireland",
+      "Bulgaria",
+      "Denmark",
+      "Belgium",
+      "Czechia",
+      "UK",
+      "Croatia",
+      "Spain",
+      "Greece",
+      "Ukraine",
+      "Sweden"
     ],
     "remote": "remote",
     "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "post-training",
-      "fine-tuning",
-      "align open-weight and proprietary base models",
-      "building bespoke evaluation suites",
-      "LLM judges",
-      "open-weight models (Llama, Qwen, Mistral, DeepSeek)"
-    ],
-    "posted": "2026-09-29T20:24:47.906Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:00248768-0f77-49f4-adf8-91223b1e654b",
-    "companyId": "company_80fe7667c7bd24cb28fdb2205feb6442",
-    "company": "Circle",
-    "companyDomain": "circle.com",
-    "role": "Senior Software Engineer",
-    "applyUrl": "https://go.landed.jobs/ee70u5s",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "Georgia",
-      "Austin, TX",
-      "Boston, MA",
-      "Chicago, IL",
-      "Los Angeles, CA",
-      "Miami, FL",
-      "New York City, NY",
-      "Phoenix, AZ",
-      "Salt Lake City, UT",
-      "Seattle, WA",
-      "Washington, D.C., DC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
+    "family": "developer_relations_solutions",
     "level": "senior",
     "skills": [
-      "object oriented languages like Java and Go",
-      "payment systems like credit cards and bank transfers",
-      "Cloud Services (AWS, Google Cloud, Microsoft Azure, etc)",
-      "SQL databases and designing schemas",
-      "design & deployment of production-quality, scalable software"
+      "LLM"
     ],
-    "posted": "2026-09-29T00:00:00.000Z",
+    "posted": "2026-11-26T16:16:41.328Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Crypto 50",
-      "$15.6B valuation"
+      "TrueUp Hot 200",
+      "$5.2B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:a2746c7b-108e-4675-831b-3d9fca912747",
-    "companyId": "company_80fe7667c7bd24cb28fdb2205feb6442",
-    "company": "Circle",
-    "companyDomain": "circle.com",
-    "role": "Senior Software Engineer",
-    "applyUrl": "https://go.landed.jobs/puybc1g",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "Miami, FL",
-      "Atlanta, GA",
-      "Salt Lake City, UT",
-      "Phoenix, AZ",
-      "Los Angeles, CA",
-      "Seattle, WA",
-      "Chicago, IL",
-      "Boston, MA",
-      "Austin, IN",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Java",
-      "Go",
-      "SQL",
-      "AWS",
-      "Google Cloud",
-      "Microsoft Azure"
-    ],
-    "posted": "2026-09-29T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Crypto 50",
-      "$15.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a5c64c64-a381-49aa-8950-a8bd22826550",
-    "companyId": "company_bfe11533395b99ab015d7e10ffb74815",
-    "company": "Mammoth Brands",
-    "companyDomain": "mammothbrands.com",
-    "role": "Staff Software Engineer, DTC",
-    "applyUrl": "https://go.landed.jobs/fzjfk1m",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Headless Shopify on React Router",
-      "Storefront API",
-      "Remix data loading and routing patterns",
-      "caching strategy",
-      "Shopify Hydrogen",
-      "integrating third-party SaaS platforms via APIs and webhooks",
-      "Custom Shopify Apps",
-      "Shopify Functions and checkout extensibility",
-      "Recharge for subscriptions",
-      "LoyaltyLion for loyalty programs",
-      "AI tooling"
-    ],
-    "posted": "2026-09-28T19:48:15.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$1.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a9bf6c51-8fd7-499d-84c8-c8640a2c6705",
-    "companyId": "company_fcc5fbd15066cca272832fe066aee72b",
-    "company": "FAR.AI",
-    "companyDomain": "far.ai",
-    "role": "Research Scientist, Applied White-Box Methods",
-    "applyUrl": "https://go.landed.jobs/ecginsk",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Berkeley, CA",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "",
-    "skills": [
-      "white-box method",
-      "activation explainers",
-      "SAEs",
-      "steering",
-      "attribution",
-      "influence functions",
-      "probes",
-      "evaluations",
-      "AI control",
-      "red-teaming",
-      "reinforcement learning",
-      "post-training of LLMs"
-    ],
-    "posted": "2026-09-28T19:45:56.671Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:d0d31273-83a0-46c0-8b5f-610a2ac70119",
@@ -4199,9 +3990,9 @@
     "companyDomain": "n8n.io",
     "role": "Senior Product Manager - Core Experience",
     "applyUrl": "https://go.landed.jobs/gdv21xa",
-    "location": "Berlin, Germany +25",
+    "location": "Germany +24",
     "locations": [
-      "Berlin, Germany",
+      "Germany",
       "Romania",
       "Norway",
       "Estonia",
@@ -4212,7 +4003,6 @@
       "Portugal",
       "Poland",
       "Serbia",
-      "Germany",
       "Austria",
       "Finland",
       "Albania",
@@ -4247,55 +4037,6 @@
       "SaaS"
     ],
     "posted": "2026-11-19T10:41:55.287Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$5.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:37f4cc14-8191-4906-ba26-82769cbd9c25",
-    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
-    "company": "n8n",
-    "companyDomain": "n8n.io",
-    "role": "Solutions Engineer Manager (US)",
-    "applyUrl": "https://go.landed.jobs/i8i5xhc",
-    "location": "🌐 Remote (Ireland, Germany, UK)",
-    "locations": [
-      "Boston, MA",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-18T19:33:23.012Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$5.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:aa5fbe4a-b08a-41d4-8fb4-e8238bb19076",
-    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
-    "company": "n8n",
-    "companyDomain": "n8n.io",
-    "role": "Solutions Engineering Manager (EMEA)",
-    "applyUrl": "https://go.landed.jobs/uxx93rj",
-    "location": "🌐 Remote (Ireland, Germany, UK)",
-    "locations": [
-      "Berlin, Germany",
-      "Germany",
-      "London, UK"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-18T19:27:11.744Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Hot 200",
@@ -4605,35 +4346,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:04b08edf-3a06-4168-b89b-d12373b3d457",
-    "companyId": "company_3cd16da65ab21d584a139c6a7e3ac942",
-    "company": "Revel Robotics",
-    "companyDomain": "revelrobotics.com",
-    "role": "IT Administrator",
-    "applyUrl": "https://go.landed.jobs/v4xtnap",
-    "location": "Prague, Czechia",
-    "locations": [
-      "Prague, Czechia"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Administer Google Workspace end to end",
-      "single sign-on and the identity provider",
-      "SAML and OIDC application integrations",
-      "SCIM provisioning",
-      "multi-factor authentication including phishing-resistant keys",
-      "Mobile device management experience on at least macOS or Windows (Jamf, Kandji, Mosyle, Intune or similar)",
-      "Scripting for automation: Python, Google Apps Script, PowerShell, bash or equivalent",
-      "Experience with ticketing and ITSM systems"
-    ],
-    "posted": "2026-11-02T22:26:10.221Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:6e613203-c6ff-4b58-9f4a-aef00fab1ac5",
     "companyId": "company_5a19888a60b21347de9696e6df7640f3",
     "company": "planqc",
@@ -4929,32 +4641,6 @@
     ]
   },
   {
-    "dedupeKey": "job:fd4c10a3-04f0-44f4-b3f4-e62d0d24668a",
-    "companyId": "company_95e4fe95e6f9568078b06240e69b29c0",
-    "company": "Plasma",
-    "companyDomain": "plasma.to",
-    "role": "Data Engineering Lead",
-    "applyUrl": "https://go.landed.jobs/0ri4ehg",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "data_engineering",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "data modelling",
-      "production pipelines"
-    ],
-    "posted": "2026-10-21T09:43:32.866Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:08337413-7dd4-4dad-a293-8cab34b8a213",
     "companyId": "company_f02b24ef45d56c77442af753b95e36f1",
     "company": "adjoe",
@@ -5150,37 +4836,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:cbdd2931-d506-4547-ac95-17a6a468dfdc",
-    "companyId": "company_82318906b96f2c8ba9b7786da02fd0ba",
-    "company": "Flexport",
-    "companyDomain": "flexport.com",
-    "role": "Senior Security Engineer, Corporate Security",
-    "applyUrl": "https://go.landed.jobs/habv78c",
-    "location": "Amsterdam, Netherlands",
-    "locations": [
-      "Amsterdam, Netherlands"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "endpoint security stack (EDR) across macOS and Windows fleets",
-      "SSPM tooling",
-      "SSO coverage, phishing-resistant MFA and passkey rollout, SCIM lifecycle automation",
-      "SIEM",
-      "incident response",
-      "Terraform",
-      "Python, Bash, or similar"
-    ],
-    "posted": "2026-10-12T12:51:06.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$8B valuation",
-      "Series E"
-    ]
-  },
-  {
     "dedupeKey": "job:6c643cca-b730-4e40-8969-83e77ee408eb",
     "companyId": "company_7759f2929c547d2bcc08914b4c326a94",
     "company": "Scope AI",
@@ -5266,6 +4921,29 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:da0dbe4a-32c2-4760-b741-c2fbc9be6604",
+    "companyId": "company_fcc5fbd15066cca272832fe066aee72b",
+    "company": "FAR.AI",
+    "companyDomain": "far.ai",
+    "role": "Tech Lead Manager, GPU Cluster Infrastructure",
+    "applyUrl": "https://go.landed.jobs/8js61i2",
+    "location": "🌐 Remote (Singapore)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "scheduling",
+      "storage"
+    ],
+    "posted": "2026-10-09T16:35:00.987Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:21debb96-3872-48be-a1be-65e13ef000ad",
     "companyId": "company_34813281aa6493c89df2e3c1457ec20f",
     "company": "One Acre Fund",
@@ -5336,32 +5014,6 @@
     ]
   },
   {
-    "dedupeKey": "job:ec501931-d0d0-4c29-b9db-e24ac4502505",
-    "companyId": "company_006106f49fec9546725b8438ac9a1225",
-    "company": "Vivid Money",
-    "companyDomain": "vivid.money",
-    "role": "Product Lead",
-    "applyUrl": "https://go.landed.jobs/jxokgka",
-    "location": "🌐 Remote (Serbia)",
-    "locations": [
-      "Serbia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "product analytics",
-      "LLMs and agents"
-    ],
-    "posted": "2026-10-06T14:14:28.287Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$780M valuation",
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:de5fb7bc-dde5-435d-abe1-a9f1fb59481c",
     "companyId": "company_1439d4f8e27dbc75b061a74438dbb019",
     "company": "Stream",
@@ -5423,31 +5075,6 @@
     "posted": "2026-10-03T10:51:45.692Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:f879ee65-578b-4e6f-9b2f-998a0a8d8291",
-    "companyId": "company_7af0bdbb945f5aec0b627c56e8b84db7",
-    "company": "ClaimSorted",
-    "companyDomain": "claimsorted.com",
-    "role": "Product Engineer // AI",
-    "applyUrl": "https://go.landed.jobs/mgj73de",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-10-02T17:55:21.228Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S24",
-      "Seed"
-    ]
   },
   {
     "dedupeKey": "job:2b479183-c00e-486c-8a41-be888a87fc8c",
@@ -5535,35 +5162,6 @@
     "companyBadges": [
       "$5.9B valuation",
       "Late stage"
-    ]
-  },
-  {
-    "dedupeKey": "job:42b066bb-c71c-449f-923c-69044b66a14b",
-    "companyId": "company_006106f49fec9546725b8438ac9a1225",
-    "company": "Vivid Money",
-    "companyDomain": "vivid.money",
-    "role": "Security Engineer (Hybrid or Remote)",
-    "applyUrl": "https://go.landed.jobs/xmsdvod",
-    "location": "🌐 Remote (Serbia)",
-    "locations": [
-      "Serbia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "SIEM",
-      "MDM",
-      "XDR/AV",
-      "VPN/ZTNA",
-      "scripting and automation"
-    ],
-    "posted": "2026-09-30T00:18:00.619Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$780M valuation",
-      "Series C"
     ]
   }
 ]
