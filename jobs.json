@@ -13,7 +13,7 @@
       "Seattle, WA",
       "US"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "security",
     "level": "senior",
@@ -40,7 +40,7 @@
       "New York City, NY",
       "US"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "security",
     "level": "",
@@ -86,6 +86,36 @@
     ]
   },
   {
+    "dedupeKey": "job:d70ae6c6-3c51-457c-ac02-4b3be8a6329c",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Software Engineer, Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/d70ae6c6-3c51-457c-ac02-4b3be8a6329c?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ad70ae6c6-3c51-457c-ac02-4b3be8a6329c",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "distributed systems",
+      "observability",
+      "Python",
+      "Go",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-04T20:53:24.064Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$10B valuation",
+      "Seed"
+    ]
+  },
+  {
     "dedupeKey": "job:350402ef-2428-4af8-8c24-bafe4aa51012",
     "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
     "company": "Anthropic",
@@ -98,7 +128,7 @@
       "New York City, NY",
       "US"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "security",
     "level": "senior",
@@ -132,7 +162,7 @@
       "Washington, D.C., DC",
       "US"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "research_science",
     "level": "",
@@ -160,7 +190,7 @@
       "Washington, D.C., DC",
       "US"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "research_science",
     "level": "",
@@ -250,6 +280,42 @@
       "distributed computing",
       "Kafka",
       "SQL"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b750a365-e130-4d22-bbcf-f4ec6401241c",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Senior Staff Engineer Software (Cortex Platform)",
+    "applyUrl": "https://www.landed.jobs/jobs/b750a365-e130-4d22-bbcf-f4ec6401241c?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab750a365-e130-4d22-bbcf-f4ec6401241c",
+    "location": "California, CA",
+    "locations": [
+      "California, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "Go",
+      "RDBMS",
+      "NoSQL",
+      "distributed cloud products",
+      "microservices architecture",
+      "GCP",
+      "AWS",
+      "Azure",
+      "Docker",
+      "Kubernetes",
+      "CI/CD pipelines"
     ],
     "posted": "2026-12-03T00:00:00.000Z",
     "companyTier": "A",
@@ -569,125 +635,105 @@
     ]
   },
   {
-    "dedupeKey": "job:aa78bd88-4cd2-4647-871e-c0a0db651d33",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Senior Staff Engineer Software (Cortex XSOAR) - US Citizen",
-    "applyUrl": "https://www.landed.jobs/jobs/aa78bd88-4cd2-4647-871e-c0a0db651d33?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aaa78bd88-4cd2-4647-871e-c0a0db651d33",
-    "location": "California, CA",
+    "dedupeKey": "job:47676119-8bcc-4e20-8cbc-67c1523e86bf",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Software Engineer, Distributed Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/47676119-8bcc-4e20-8cbc-67c1523e86bf?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A47676119-8bcc-4e20-8cbc-67c1523e86bf",
+    "location": "San Francisco, CA · New York City, NY",
     "locations": [
-      "California, CA"
+      "San Francisco, CA",
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
     "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Go",
-      "Python",
-      "GCP",
-      "AWS",
-      "Azure",
-      "Docker",
-      "Kubernetes",
-      "Linux/Unix",
-      "RDBMS",
-      "NoSQL",
-      "CI/CD pipelines",
-      "infrastructure as code (IaC)"
-    ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:aeac1106-e127-40a4-8085-680f73c9c6fe",
-    "companyId": "company_461508b765d627ae86330e2b8a95e632",
-    "company": "fal",
-    "companyDomain": "fal.ai",
-    "role": "Senior Infrastructure Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/aeac1106-e127-40a4-8085-680f73c9c6fe?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aaeac1106-e127-40a4-8085-680f73c9c6fe",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
     "level": "senior",
     "skills": [
-      "NVIDIA GPU stack",
-      "open kernel modules",
-      "GSP firmware",
-      "MIG",
-      "vGPU",
-      "GPU confidential computing"
+      "Python",
+      "Go",
+      "C++",
+      "containerization",
+      "orchestration",
+      "distributed compute frameworks",
+      "network programming",
+      "load balancing",
+      "distributed storage systems",
+      "GPUs",
+      "TPUs"
     ],
-    "posted": "2026-11-06T00:46:02.054Z",
+    "posted": "2026-11-17T03:02:18.982Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$4.5B valuation"
+      "$10B valuation",
+      "Seed"
     ]
   },
   {
-    "dedupeKey": "job:9137b397-8e00-449a-b004-60a4f95acb6f",
-    "companyId": "company_461508b765d627ae86330e2b8a95e632",
-    "company": "fal",
-    "companyDomain": "fal.ai",
-    "role": "Staff Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/9137b397-8e00-449a-b004-60a4f95acb6f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A9137b397-8e00-449a-b004-60a4f95acb6f",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:ed45e23b-6546-46cc-9fa1-7a194bed7f7f",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Software Engineer, Data Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/ed45e23b-6546-46cc-9fa1-7a194bed7f7f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aed45e23b-6546-46cc-9fa1-7a194bed7f7f",
+    "location": "San Francisco, CA · New York City, NY",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
-    "family": "security",
-    "level": "staff",
+    "family": "software_engineering",
+    "level": "",
     "skills": [
-      "hands-on security engineering",
-      "GPU infrastructure",
-      "ML platforms",
-      "multi-tenant compute",
-      "SOC 2",
-      "ISO 27001 audits"
+      "Python",
+      "Rust",
+      "Apache Spark",
+      "Ray",
+      "Kafka",
+      "dbt",
+      "Terraform",
+      "Airflow"
     ],
-    "posted": "2026-11-06T00:45:19.433Z",
+    "posted": "2026-11-16T19:46:28.895Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$4.5B valuation"
+      "$10B valuation",
+      "Seed"
     ]
   },
   {
-    "dedupeKey": "job:fa387d6f-dabc-47a6-b13f-2a7b9f1ad50f",
-    "companyId": "company_39f5584208c174b16a349b5e0d753a06",
-    "company": "Agave",
-    "companyDomain": "useagave.com",
-    "role": "Engineering Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/fa387d6f-dabc-47a6-b13f-2a7b9f1ad50f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Afa387d6f-dabc-47a6-b13f-2a7b9f1ad50f",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:80088a30-a443-4b38-8df9-7202d34ba7ef",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Senior Data Analyst - Office of the Chief Data Officer, Central Analytics",
+    "applyUrl": "https://www.landed.jobs/jobs/80088a30-a443-4b38-8df9-7202d34ba7ef?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A80088a30-a443-4b38-8df9-7202d34ba7ef",
+    "location": "McLean, VA",
     "locations": [
-      "San Francisco, CA"
+      "McLean, VA"
     ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "senior",
     "skills": [
-      "full-stack",
-      "cloud infrastructure (e.g. AWS)",
-      "distributed systems"
+      "Python",
+      "R",
+      "Spark",
+      "SQL",
+      "Snowflake",
+      "AWS",
+      "business intelligence visualization tool",
+      "Agile",
+      "Lean",
+      "Six Sigma"
     ],
-    "posted": "2026-11-06T01:05:40.926Z",
+    "posted": "2026-11-10T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "YC W22"
+      "Public"
     ]
   },
   {
@@ -739,6 +785,34 @@
     "companyTier": "C",
     "companyBadges": [
       "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4fbe5c09-68f4-4c72-a082-e9ea00f046de",
+    "companyId": "company_0595f0929a02a285c119847c19f85395",
+    "company": "Verily",
+    "companyDomain": "verily.com",
+    "role": "Director of Solutions Engineering - Scientific and Data Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/4fbe5c09-68f4-4c72-a082-e9ea00f046de?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A4fbe5c09-68f4-4c72-a082-e9ea00f046de",
+    "location": "Dallas, TX · San Bruno, CA",
+    "locations": [
+      "Dallas, TX",
+      "San Bruno, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "AI/ML techniques (LLMs, NLP, generative AI)",
+      "cloud platforms",
+      "data pipelines",
+      "enterprise integration"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$10B valuation"
     ]
   },
   {
@@ -968,24 +1042,39 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:8f3b0440-1621-47d3-847f-d74b346ee59f",
-    "companyId": "company_c847b47810d11fb053ac997331abee3e",
-    "company": "Solcoa Industries",
-    "companyDomain": "solcoa.tech",
-    "role": "Powder Metallurgy Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/8f3b0440-1621-47d3-847f-d74b346ee59f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A8f3b0440-1621-47d3-847f-d74b346ee59f",
-    "location": "Alameda, CA",
+    "dedupeKey": "job:dc1dbbf6-535b-48e7-8901-b4c1fbfa75f1",
+    "companyId": "company_3524a00af4d9049277f99a5feb5b273a",
+    "company": "Antares",
+    "companyDomain": "antaresindustries.com",
+    "role": "Senior Thermal Fluids Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/dc1dbbf6-535b-48e7-8901-b4c1fbfa75f1?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Adc1dbbf6-535b-48e7-8901-b4c1fbfa75f1",
+    "location": "Los Angeles, CA",
     "locations": [
-      "Alameda, CA"
+      "Los Angeles, CA"
     ],
     "remote": "",
     "region": "us",
     "family": "research_science",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-17T23:13:53.153Z",
-    "companyTier": "U",
-    "companyBadges": []
+    "level": "senior",
+    "skills": [
+      "thermal-fluids models",
+      "CFD models",
+      "Fluent",
+      "CFX",
+      "Star-CCM+",
+      "conjugate heat transfer",
+      "Computer Aided Design (CAD)",
+      "Siemens NX",
+      "Python",
+      "MatLab",
+      "VBA",
+      "Finite Element Analysis (FEA)"
+    ],
+    "posted": "2026-11-17T21:16:52.931Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series C"
+    ]
   },
   {
     "dedupeKey": "job:2aab3e9a-8f1c-44ca-bf9c-5125dd6ea569",
@@ -1182,6 +1271,92 @@
     "companyTier": "C",
     "companyBadges": [
       "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:fa387d6f-dabc-47a6-b13f-2a7b9f1ad50f",
+    "companyId": "company_39f5584208c174b16a349b5e0d753a06",
+    "company": "Agave",
+    "companyDomain": "useagave.com",
+    "role": "Engineering Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/fa387d6f-dabc-47a6-b13f-2a7b9f1ad50f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Afa387d6f-dabc-47a6-b13f-2a7b9f1ad50f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "full-stack",
+      "cloud infrastructure (e.g. AWS)",
+      "distributed systems"
+    ],
+    "posted": "2026-11-06T01:05:40.926Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W22"
+    ]
+  },
+  {
+    "dedupeKey": "job:aeac1106-e127-40a4-8085-680f73c9c6fe",
+    "companyId": "company_461508b765d627ae86330e2b8a95e632",
+    "company": "fal",
+    "companyDomain": "fal.ai",
+    "role": "Senior Infrastructure Security Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/aeac1106-e127-40a4-8085-680f73c9c6fe?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aaeac1106-e127-40a4-8085-680f73c9c6fe",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "NVIDIA GPU stack",
+      "open kernel modules",
+      "GSP firmware",
+      "MIG",
+      "vGPU",
+      "GPU confidential computing"
+    ],
+    "posted": "2026-11-06T00:46:02.054Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$4.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9137b397-8e00-449a-b004-60a4f95acb6f",
+    "companyId": "company_461508b765d627ae86330e2b8a95e632",
+    "company": "fal",
+    "companyDomain": "fal.ai",
+    "role": "Staff Security Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/9137b397-8e00-449a-b004-60a4f95acb6f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A9137b397-8e00-449a-b004-60a4f95acb6f",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "staff",
+    "skills": [
+      "hands-on security engineering",
+      "GPU infrastructure",
+      "ML platforms",
+      "multi-tenant compute",
+      "SOC 2",
+      "ISO 27001 audits"
+    ],
+    "posted": "2026-11-06T00:45:19.433Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$4.5B valuation"
     ]
   },
   {
@@ -1693,6 +1868,26 @@
     "companyBadges": [
       "Series A"
     ]
+  },
+  {
+    "dedupeKey": "job:a7d642b2-f794-44dc-95b9-4f05367cb9c3",
+    "companyId": "company_0e2a4ce2ac3f89ddfa4014619cffe08d",
+    "company": "Mass General Brigham",
+    "companyDomain": "brighamandwomens.org",
+    "role": "Postdoctoral Research Fellow in Computational Neuroscience",
+    "applyUrl": "https://www.landed.jobs/jobs/a7d642b2-f794-44dc-95b9-4f05367cb9c3?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa7d642b2-f794-44dc-95b9-4f05367cb9c3",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-03T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:d1d7d62c-5e1a-428e-8de8-ee2da1756468",
@@ -2271,41 +2466,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:dc1dbbf6-535b-48e7-8901-b4c1fbfa75f1",
-    "companyId": "company_3524a00af4d9049277f99a5feb5b273a",
-    "company": "Antares",
-    "companyDomain": "antaresindustries.com",
-    "role": "Senior Thermal Fluids Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/dc1dbbf6-535b-48e7-8901-b4c1fbfa75f1?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Adc1dbbf6-535b-48e7-8901-b4c1fbfa75f1",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "thermal-fluids models",
-      "CFD models",
-      "Fluent",
-      "CFX",
-      "Star-CCM+",
-      "conjugate heat transfer",
-      "Computer Aided Design (CAD)",
-      "Siemens NX",
-      "Python",
-      "MatLab",
-      "VBA",
-      "Finite Element Analysis (FEA)"
-    ],
-    "posted": "2026-10-27T19:55:55.475Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:a5995c93-cc07-4a69-954e-2f1725750928",
     "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
     "company": "Thinking Machines Lab",
@@ -2334,94 +2494,6 @@
       "large-scale deletion and retention systems"
     ],
     "posted": "2026-10-27T18:52:00.446Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:d9aab1f2-acbe-433a-b01e-0c6857bc1894",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Security Engineer, Detection & Response",
-    "applyUrl": "https://www.landed.jobs/jobs/d9aab1f2-acbe-433a-b01e-0c6857bc1894?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ad9aab1f2-acbe-433a-b01e-0c6857bc1894",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "Snowflake",
-      "BigQuery",
-      "Kafka"
-    ],
-    "posted": "2026-10-27T18:51:47.978Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:d4dbbba9-ea2e-4a5e-8de4-365d3d928604",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Application Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/d4dbbba9-ea2e-4a5e-8de4-365d3d928604?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ad4dbbba9-ea2e-4a5e-8de4-365d3d928604",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "threat modeling",
-      "authentication",
-      "authorization",
-      "session management",
-      "input validation",
-      "CI/CD checks",
-      "dependency management",
-      "vulnerability detection",
-      "ML/LLM APIs"
-    ],
-    "posted": "2026-10-27T16:24:28.319Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:847d82c1-0565-4c86-beca-b1be006103e1",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Infrastructure Engineer, Security",
-    "applyUrl": "https://www.landed.jobs/jobs/847d82c1-0565-4c86-beca-b1be006103e1?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A847d82c1-0565-4c86-beca-b1be006103e1",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "Infrastructure as Code (Terraform or similar)",
-      "ML infrastructure, GPU clusters, or large-scale training environments",
-      "profiling and tuning high-throughput systems"
-    ],
-    "posted": "2026-10-27T16:23:44.228Z",
     "companyTier": "A",
     "companyBadges": [
       "$10B valuation",
@@ -2824,7 +2896,7 @@
     "remote": "",
     "region": "us",
     "family": "software_engineering",
-    "level": "",
+    "level": "entry",
     "skills": [
       "C++",
       "CUDA",
@@ -2840,33 +2912,6 @@
     "companyBadges": [
       "YC S24",
       "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:4fbe5c09-68f4-4c72-a082-e9ea00f046de",
-    "companyId": "company_0595f0929a02a285c119847c19f85395",
-    "company": "Verily",
-    "companyDomain": "verily.com",
-    "role": "Director of Solutions Engineering - Scientific and Data Solutions",
-    "applyUrl": "https://www.landed.jobs/jobs/4fbe5c09-68f4-4c72-a082-e9ea00f046de?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A4fbe5c09-68f4-4c72-a082-e9ea00f046de",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "AI/ML techniques (LLMs, NLP, generative AI)",
-      "cloud platforms",
-      "data pipelines",
-      "enterprise integration"
-    ],
-    "posted": "2026-10-21T00:00:00.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$10B valuation"
     ]
   },
   {
@@ -2974,39 +3019,6 @@
     "companyTier": "C",
     "companyBadges": [
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:80088a30-a443-4b38-8df9-7202d34ba7ef",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Senior Data Analyst - Office of the Chief Data Officer, Central Analytics",
-    "applyUrl": "https://www.landed.jobs/jobs/80088a30-a443-4b38-8df9-7202d34ba7ef?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A80088a30-a443-4b38-8df9-7202d34ba7ef",
-    "location": "McLean, VA",
-    "locations": [
-      "McLean, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "R",
-      "Spark",
-      "SQL",
-      "Snowflake",
-      "AWS",
-      "business intelligence visualization tool",
-      "Agile",
-      "Lean",
-      "Six Sigma"
-    ],
-    "posted": "2026-10-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -3493,29 +3505,6 @@
     ]
   },
   {
-    "dedupeKey": "job:60f53cfd-7496-41c2-b088-5a5c01997702",
-    "companyId": "company_fcc5fbd15066cca272832fe066aee72b",
-    "company": "FAR.AI",
-    "companyDomain": "far.ai",
-    "role": "Research Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/60f53cfd-7496-41c2-b088-5a5c01997702?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A60f53cfd-7496-41c2-b088-5a5c01997702",
-    "location": "🌐 Remote (Singapore, US)",
-    "locations": [
-      "Berkeley, CA",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "ML engineering"
-    ],
-    "posted": "2026-10-07T18:54:38.155Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:7ab69d0c-78c8-4134-8d6d-ebf8d9b4de78",
     "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
     "company": "n8n",
@@ -3729,6 +3718,64 @@
     "companyBadges": [
       "Series B"
     ]
+  },
+  {
+    "dedupeKey": "job:3124071a-3f4b-41d0-b90e-4a87231fab41",
+    "companyId": "company_ec5d4d7f33a1adff2408dff2670e8cab",
+    "company": "PAIR Finance",
+    "companyDomain": "pairfinance.com",
+    "role": "Senior Software Engineer - Ruby on Rails (f/m/d)",
+    "applyUrl": "https://www.landed.jobs/jobs/3124071a-3f4b-41d0-b90e-4a87231fab41?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A3124071a-3f4b-41d0-b90e-4a87231fab41",
+    "location": "Berlin, Germany",
+    "locations": [
+      "Berlin, Germany"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Ruby on Rails",
+      "Go",
+      "Python",
+      "TDD",
+      "CI/CD",
+      "Vue.js",
+      "GraphQL",
+      "AWS",
+      "Terraform",
+      "Docker",
+      "Linux",
+      "Agile"
+    ],
+    "posted": "2026-11-30T10:44:59.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2de22b35-711b-4a22-ad48-a85a680ac757",
+    "companyId": "company_7759f2929c547d2bcc08914b4c326a94",
+    "company": "Scope AI",
+    "companyDomain": "getscope.ai",
+    "role": "Senior Design Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/2de22b35-711b-4a22-ad48-a85a680ac757?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2de22b35-711b-4a22-ad48-a85a680ac757",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "prototype in code",
+      "design system",
+      "mobile details: touch targets, offline, errors",
+      "AI"
+    ],
+    "posted": "2026-11-16T11:44:20.412Z",
+    "companyTier": "C",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:2f6100f3-d24c-4359-8a6e-cdaf162c6b44",
@@ -4082,9 +4129,10 @@
     "companyDomain": "planqc.eu",
     "role": "Quantum Compiler Engineer​",
     "applyUrl": "https://www.landed.jobs/jobs/6e613203-c6ff-4b58-9f4a-aef00fab1ac5?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A6e613203-c6ff-4b58-9f4a-aef00fab1ac5",
-    "location": "Garching b. München (DE)",
+    "location": "Garching bei München, Germany · Germany",
     "locations": [
-      "Garching b. München (DE)"
+      "Garching bei München, Germany",
+      "Germany"
     ],
     "remote": "hybrid",
     "region": "world",
@@ -4292,28 +4340,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:b488e247-fa3e-4c41-9b18-51564e68a0e7",
-    "companyId": "company_b94c24534fc9d382662206f7e053619a",
-    "company": "Quantum Motion",
-    "companyDomain": "quantummotion.tech",
-    "role": "Quantum Theory Internship Programme 2027",
-    "applyUrl": "https://www.landed.jobs/jobs/b488e247-fa3e-4c41-9b18-51564e68a0e7?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab488e247-fa3e-4c41-9b18-51564e68a0e7",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "research_science",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-10-22T00:13:18.829Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:80ac2901-32ca-4b26-bc13-5f332e9f464b",
     "companyId": "company_5e744050a029665c7b59d7c57ca0fa28",
     "company": "KERNEL",
@@ -4342,6 +4368,28 @@
     "companyTier": "C",
     "companyBadges": [
       "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:b488e247-fa3e-4c41-9b18-51564e68a0e7",
+    "companyId": "company_b94c24534fc9d382662206f7e053619a",
+    "company": "Quantum Motion",
+    "companyDomain": "quantummotion.tech",
+    "role": "Quantum Theory Internship Programme 2027",
+    "applyUrl": "https://www.landed.jobs/jobs/b488e247-fa3e-4c41-9b18-51564e68a0e7?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab488e247-fa3e-4c41-9b18-51564e68a0e7",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "research_science",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-10-21T15:47:03.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series C"
     ]
   },
   {
@@ -4412,40 +4460,6 @@
     "posted": "2026-10-19T21:13:28.721Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:845241ed-6d5d-4c90-a561-07019d52d2a9",
-    "companyId": "company_8a2a099f86fbd1e25e4067a341b2ea35",
-    "company": "ServiceNow",
-    "companyDomain": "servicenow.com",
-    "role": "Staff Information Security Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/845241ed-6d5d-4c90-a561-07019d52d2a9?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A845241ed-6d5d-4c90-a561-07019d52d2a9",
-    "location": "Toronto, Canada",
-    "locations": [
-      "Toronto, Canada"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "SIEM solutions",
-      "logging tools",
-      "load balancers",
-      "firewalls",
-      "WAFs",
-      "IDS/IPS",
-      "vulnerability management platforms",
-      "encryption techniques",
-      "AI technologies",
-      "web-based vulnerability exploitation"
-    ],
-    "posted": "2026-10-19T20:08:56.685Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$115B valuation",
-      "Public"
-    ]
   },
   {
     "dedupeKey": "job:9fd91d52-7a9d-45f2-bfe6-ccba1f16a757",
@@ -4539,31 +4553,6 @@
       "TrueUp Remote 200",
       "$23.9B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:2de22b35-711b-4a22-ad48-a85a680ac757",
-    "companyId": "company_7759f2929c547d2bcc08914b4c326a94",
-    "company": "Scope AI",
-    "companyDomain": "getscope.ai",
-    "role": "Senior Design Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2de22b35-711b-4a22-ad48-a85a680ac757?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2de22b35-711b-4a22-ad48-a85a680ac757",
-    "location": "London, UK",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [
-      "prototype in code",
-      "design system",
-      "mobile details: touch targets, offline, errors",
-      "AI"
-    ],
-    "posted": "2026-10-13T17:33:57.314Z",
-    "companyTier": "C",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:6c643cca-b730-4e40-8969-83e77ee408eb",
@@ -4674,73 +4663,31 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:21debb96-3872-48be-a1be-65e13ef000ad",
-    "companyId": "company_34813281aa6493c89df2e3c1457ec20f",
-    "company": "One Acre Fund",
-    "companyDomain": "oneacrefund.org",
-    "role": "Tupande Research and Evaluations Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/21debb96-3872-48be-a1be-65e13ef000ad?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A21debb96-3872-48be-a1be-65e13ef000ad",
-    "location": "Kakamega, Kenya",
+    "dedupeKey": "job:dd5376ce-62c2-4fc0-98d9-d9656148088d",
+    "companyId": "company_fcc5fbd15066cca272832fe066aee72b",
+    "company": "FAR.AI",
+    "companyDomain": "far.ai",
+    "role": "Senior Software Engineer, GPU Cluster Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/dd5376ce-62c2-4fc0-98d9-d9656148088d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Add5376ce-62c2-4fc0-98d9-d9656148088d",
+    "location": "🌐 Remote (Singapore)",
     "locations": [
-      "Kakamega, Kenya"
+      "US"
     ],
-    "remote": "",
-    "region": "world",
-    "family": "research_science",
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
     "level": "senior",
     "skills": [
-      "Stata",
-      "R",
-      "propensity score matching",
-      "difference-in-differences",
-      "regression discontinuity"
+      "Kubernetes",
+      "GPU",
+      "batch scheduling",
+      "Linux",
+      "Slurm",
+      "Kueue",
+      "Volcano"
     ],
-    "posted": "2026-10-07T12:00:45.000Z",
+    "posted": "2026-10-09T16:34:56.708Z",
     "companyTier": "U",
     "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:2fbfcf04-b82e-4d58-bc29-174896880d8c",
-    "companyId": "company_393b54f2b6b6902f465a0b51eb4eaef7",
-    "company": "Dryft",
-    "companyDomain": "dryft.ai",
-    "role": "Forward Deployed Engineer - Germany",
-    "applyUrl": "https://www.landed.jobs/jobs/2fbfcf04-b82e-4d58-bc29-174896880d8c?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2fbfcf04-b82e-4d58-bc29-174896880d8c",
-    "location": "Munich, Germany",
-    "locations": [
-      "Munich, Germany"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-10-07T02:27:16.870Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:fb59e046-e20f-4a4e-8216-09652e00a19f",
-    "companyId": "company_393b54f2b6b6902f465a0b51eb4eaef7",
-    "company": "Dryft",
-    "companyDomain": "dryft.ai",
-    "role": "Member of Technical Staff - Germany",
-    "applyUrl": "https://www.landed.jobs/jobs/fb59e046-e20f-4a4e-8216-09652e00a19f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Afb59e046-e20f-4a4e-8216-09652e00a19f",
-    "location": "Munich, Germany",
-    "locations": [
-      "Munich, Germany"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [],
-    "posted": "2026-10-07T02:24:18.960Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
   }
 ]
