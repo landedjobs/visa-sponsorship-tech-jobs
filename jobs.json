@@ -1,5 +1,32 @@
 [
   {
+    "dedupeKey": "job:40b22493-77d2-4fd9-88e8-f4e693b14583",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Product Manager, Compute",
+    "applyUrl": "https://www.landed.jobs/jobs/40b22493-77d2-4fd9-88e8-f4e693b14583?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A40b22493-77d2-4fd9-88e8-f4e693b14583",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "product_management",
+    "level": "",
+    "skills": [
+      "Kubernetes"
+    ],
+    "posted": "2026-12-11T18:39:10.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:c8c04e4a-f6fe-484c-8181-a84aac2005f6",
     "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
     "company": "Anthropic",
@@ -251,31 +278,6 @@
       "JavaScript"
     ],
     "posted": "2026-12-08T22:29:09.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:953e6b9b-73f0-43eb-8605-640d85ef02b4",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Web Designer, Editorial",
-    "applyUrl": "https://www.landed.jobs/jobs/953e6b9b-73f0-43eb-8605-640d85ef02b4?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A953e6b9b-73f0-43eb-8605-640d85ef02b4",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-08T22:26:42.000Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Hot 200",
@@ -602,13 +604,12 @@
     "companyDomain": "n8n.io",
     "role": "Senior Solutions Engineer | East Coast/Central - Remote",
     "applyUrl": "https://www.landed.jobs/jobs/0936f617-4c1e-4868-988e-ea176d58e753?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0936f617-4c1e-4868-988e-ea176d58e753",
-    "location": "Boston, MA +10",
+    "location": "Massachusetts, MA +9",
     "locations": [
-      "Boston, MA",
+      "Massachusetts, MA",
       "Pennsylvania, PA",
       "Florida, NY",
       "New York City, NY",
-      "Massachusetts, MA",
       "Virginia, VA",
       "Illinois, IL",
       "Georgia",
@@ -735,6 +736,60 @@
     ]
   },
   {
+    "dedupeKey": "job:f18ca993-0d0e-4409-a952-c537489e8721",
+    "companyId": "company_5030c801b66d5206933058eb7c9ad864",
+    "company": "Terranox AI",
+    "companyDomain": "terranox.ai",
+    "role": "Winter/Spring Intern - AI/ML Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/f18ca993-0d0e-4409-a952-c537489e8721?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Af18ca993-0d0e-4409-a952-c537489e8721",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "intern",
+    "skills": [
+      "Computer vision",
+      "LLMs",
+      "Machine Learning"
+    ],
+    "posted": "2026-12-12T01:17:38.464Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W26",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:ce413e03-853d-4e06-91d2-aa32369a926b",
+    "companyId": "company_835561dbc345972632ad19760d0c6f03",
+    "company": "Ello",
+    "companyDomain": "ello.com",
+    "role": "Platform Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/ce413e03-853d-4e06-91d2-aa32369a926b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ace413e03-853d-4e06-91d2-aa32369a926b",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Terraform",
+      "containers",
+      "CI/CD"
+    ],
+    "posted": "2026-12-12T01:10:16.415Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W20",
+      "Series A"
+    ]
+  },
+  {
     "dedupeKey": "job:5a1bc643-7dad-4c9f-b9a3-ffbbc017b4d6",
     "companyId": "company_5ff505e5eb3566d3a4220d2ca17f2797",
     "company": "Latent",
@@ -819,6 +874,121 @@
       "YC W23",
       "Series A"
     ]
+  },
+  {
+    "dedupeKey": "job:a0b17c42-7d79-4ebd-9e04-360a978ffffa",
+    "companyId": "company_ffadb009c5777344ba8a3ba24ec6fe19",
+    "company": "Buck Institute",
+    "companyDomain": "buckinstitute.org",
+    "role": "Postdoctoral Researcher-Schilling lab",
+    "applyUrl": "https://www.landed.jobs/jobs/a0b17c42-7d79-4ebd-9e04-360a978ffffa?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa0b17c42-7d79-4ebd-9e04-360a978ffffa",
+    "location": "Novato, CA",
+    "locations": [
+      "Novato, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-13T10:52:43.486Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bd555a3b-a19f-4ae3-a337-2587bc5777ac",
+    "companyId": "company_ffadb009c5777344ba8a3ba24ec6fe19",
+    "company": "Buck Institute",
+    "companyDomain": "buckinstitute.org",
+    "role": "Bioinformatics & Data Scientist or Postdoctoral Researcher- Furman lab",
+    "applyUrl": "https://www.landed.jobs/jobs/bd555a3b-a19f-4ae3-a337-2587bc5777ac?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Abd555a3b-a19f-4ae3-a337-2587bc5777ac",
+    "location": "Novato, CA",
+    "locations": [
+      "Novato, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "large language models"
+    ],
+    "posted": "2026-12-13T10:52:43.486Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d7370a1d-83a8-4314-afac-f85b514d7d4f",
+    "companyId": "company_6a29e1ab37d644dfc15c1b4813289f3c",
+    "company": "Conduct",
+    "companyDomain": "conduct.ai",
+    "role": "Founding Brand Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/d7370a1d-83a8-4314-afac-f85b514d7d4f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ad7370a1d-83a8-4314-afac-f85b514d7d4f",
+    "location": "New York City, NY · London, UK",
+    "locations": [
+      "New York City, NY",
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "brand identity",
+      "design systems",
+      "digital",
+      "motion",
+      "print",
+      "events"
+    ],
+    "posted": "2026-12-11T16:54:23.910Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:ee71b8b6-349c-4dd6-b83f-858902257609",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "DAT Feature and Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/ee71b8b6-349c-4dd6-b83f-858902257609?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aee71b8b6-349c-4dd6-b83f-858902257609",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-11T15:08:56.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d9998243-7634-4adc-9aea-8fe34b161a25",
+    "companyId": "company_7bf8fa2643c1197c749dba966aed0a85",
+    "company": "CACI International",
+    "companyDomain": "caci.com",
+    "role": "Network Engineer- Tier 3- Intelligence Community",
+    "applyUrl": "https://www.landed.jobs/jobs/d9998243-7634-4adc-9aea-8fe34b161a25?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ad9998243-7634-4adc-9aea-8fe34b161a25",
+    "location": "Washington, D.C., DC",
+    "locations": [
+      "Washington, D.C., DC"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-11T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:3d501a92-2a35-46e1-8b3d-87210ebe485b",
@@ -1562,36 +1732,6 @@
     ]
   },
   {
-    "dedupeKey": "job:65502b77-289b-4d7b-bf70-489f5ea0ccda",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Principal Data Analyst - Analytics & Transformation",
-    "applyUrl": "https://www.landed.jobs/jobs/65502b77-289b-4d7b-bf70-489f5ea0ccda?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A65502b77-289b-4d7b-bf70-489f5ea0ccda",
-    "location": "McLean, VA · Richmond, VA",
-    "locations": [
-      "McLean, VA",
-      "Richmond, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "Python, R, Spark, and SQL",
-      "data warehouses/SQL, unstructured data",
-      "AWS services",
-      "business intelligence visualization tool",
-      "process management and improvement methodologies – Agile, Lean, Six Sigma",
-      "Data Governance and Data Quality Management"
-    ],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:80088a30-a443-4b38-8df9-7202d34ba7ef",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -1718,30 +1858,6 @@
     "companyBadges": [
       "Series A"
     ]
-  },
-  {
-    "dedupeKey": "job:9ef80a7e-3821-466c-84eb-9357fad73e42",
-    "companyId": "company_343f98d4b36fcd1acc49929f9cdc91b5",
-    "company": "Poesis AI",
-    "companyDomain": "poesis.ai",
-    "role": "Member of Technical Staff | Production & Trading Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/9ef80a7e-3821-466c-84eb-9357fad73e42?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A9ef80a7e-3821-466c-84eb-9357fad73e42",
-    "location": "Menlo Park, CA · New York City, NY",
-    "locations": [
-      "Menlo Park, CA",
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "AI agents",
-      "LLM"
-    ],
-    "posted": "2026-11-06T21:48:47.374Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:fd13c654-1d89-47e7-a6c1-0d9fa18d0752",
@@ -3529,262 +3645,11 @@
     ]
   },
   {
-    "dedupeKey": "job:a696ef9e-848f-4b2e-8274-9dedac7c8d9a",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Prin Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/a696ef9e-848f-4b2e-8274-9dedac7c8d9a?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa696ef9e-848f-4b2e-8274-9dedac7c8d9a",
-    "location": "Lafayette, CO +2",
-    "locations": [
-      "Lafayette, CO",
-      "Mounds View, MN",
-      "North Haven, CT"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "principal",
-    "skills": [
-      "C++ Qt/QML",
-      "GUI application design and development",
-      "Security and Risk analysis"
-    ],
-    "posted": "2026-10-15T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:76759785-7057-4a02-9652-f63b86cb88cb",
-    "companyId": "company_726eee4eaed8b95523b5c99b0e25a7a1",
-    "company": "TypeSafe AI",
-    "companyDomain": "typesafe.ai",
-    "role": "Software Engineer Generalist",
-    "applyUrl": "https://www.landed.jobs/jobs/76759785-7057-4a02-9652-f63b86cb88cb?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A76759785-7057-4a02-9652-f63b86cb88cb",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "engineering",
-      "LLM models"
-    ],
-    "posted": "2026-10-14T23:16:36.680Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:f549d8ca-dabb-41ea-8601-9b82a407541e",
-    "companyId": "company_bd12402250791f82722636f2d5fdb5ef",
-    "company": "Ibotta",
-    "companyDomain": "ibotta.com",
-    "role": "Director, Product Management - Campaign Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/f549d8ca-dabb-41ea-8601-9b82a407541e?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Af549d8ca-dabb-41ea-8601-9b82a407541e",
-    "location": "Denver, CO",
-    "locations": [
-      "Denver, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "Claude",
-      "ChatGPT"
-    ],
-    "posted": "2026-10-14T22:34:42.932Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:b2b47412-e952-46e2-84f7-bdc1bc217f3b",
-    "companyId": "company_1e306a1324fd01fdf1e5761792874c28",
-    "company": "Pluralis Research",
-    "companyDomain": "pluralis.ai",
-    "role": "Research Scientist - Pre-training",
-    "applyUrl": "https://www.landed.jobs/jobs/b2b47412-e952-46e2-84f7-bdc1bc217f3b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab2b47412-e952-46e2-84f7-bdc1bc217f3b",
-    "location": "🌐 Remote (Australia, US)",
-    "locations": [
-      "San Francisco, CA",
-      "Australia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "PyTorch",
-      "FSDP",
-      "DeepSpeed",
-      "Megatron",
-      "Python",
-      "P2P networking",
-      "NAT traversal",
-      "RL",
-      "inference",
-      "serving systems"
-    ],
-    "posted": "2026-10-14T13:19:47.572Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:1e5e5ff0-2743-4298-b956-e7a1fc13b53b",
-    "companyId": "company_1e306a1324fd01fdf1e5761792874c28",
-    "company": "Pluralis Research",
-    "companyDomain": "pluralis.ai",
-    "role": "Research Scientist - Decentralized Training and Inference Verification",
-    "applyUrl": "https://www.landed.jobs/jobs/1e5e5ff0-2743-4298-b956-e7a1fc13b53b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1e5e5ff0-2743-4298-b956-e7a1fc13b53b",
-    "location": "🌐 Remote (Australia, US)",
-    "locations": [
-      "San Francisco, CA",
-      "Australia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "statistical decision system",
-      "statistics",
-      "probability",
-      "cryptographic proofs",
-      "trusted hardware"
-    ],
-    "posted": "2026-10-14T13:18:33.297Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:db35e226-5a63-4483-a96f-e144187b1312",
-    "companyId": "company_1e306a1324fd01fdf1e5761792874c28",
-    "company": "Pluralis Research",
-    "companyDomain": "pluralis.ai",
-    "role": "Research Scientist - Geo-Distributed Inference",
-    "applyUrl": "https://www.landed.jobs/jobs/db35e226-5a63-4483-a96f-e144187b1312?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Adb35e226-5a63-4483-a96f-e144187b1312",
-    "location": "🌐 Remote (Australia, US)",
-    "locations": [
-      "San Francisco, CA",
-      "Australia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "serving-engine internals",
-      "low-bandwidth networking",
-      "MLX",
-      "P2P networking",
-      "NAT traversal"
-    ],
-    "posted": "2026-10-14T13:17:51.500Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:5d3dc990-6cac-4e99-9e1b-6a181fbc6725",
-    "companyId": "company_1e306a1324fd01fdf1e5761792874c28",
-    "company": "Pluralis Research",
-    "companyDomain": "pluralis.ai",
-    "role": "Research Scientist - Post-Training",
-    "applyUrl": "https://www.landed.jobs/jobs/5d3dc990-6cac-4e99-9e1b-6a181fbc6725?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A5d3dc990-6cac-4e99-9e1b-6a181fbc6725",
-    "location": "🌐 Remote (Australia, US)",
-    "locations": [
-      "San Francisco, CA",
-      "Australia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "RL post-training",
-      "Python",
-      "PyTorch",
-      "vLLM",
-      "SGLang"
-    ],
-    "posted": "2026-10-14T13:16:33.321Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:1227b492-0c39-47fb-b61c-33245b9bef0b",
-    "companyId": "company_a3a52f19b03c26e68e03090f49b6d9e5",
-    "company": "Embedding VC",
-    "companyDomain": "embedding.vc",
-    "role": "Growth Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/1227b492-0c39-47fb-b61c-33245b9bef0b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1227b492-0c39-47fb-b61c-33245b9bef0b",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [
-      "Amplitude or similar analytics platforms",
-      "Stripe",
-      "GA4",
-      "attribution tools",
-      "lifecycle platforms such as Braze, Iterable, or Customer.io",
-      "AI tools",
-      "onboarding and user funnels"
-    ],
-    "posted": "2026-10-13T20:38:31.227Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:95b29e5f-a60c-4793-b781-09f695558da0",
-    "companyId": "company_343f98d4b36fcd1acc49929f9cdc91b5",
-    "company": "Poesis AI",
-    "companyDomain": "poesis.ai",
-    "role": "Member of Technical Staff | Machine Learning",
-    "applyUrl": "https://www.landed.jobs/jobs/95b29e5f-a60c-4793-b781-09f695558da0?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A95b29e5f-a60c-4793-b781-09f695558da0",
-    "location": "Menlo Park, CA",
-    "locations": [
-      "Menlo Park, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "strong quantitative judgment",
-      "financial, fundamental, alternative, or time-series data",
-      "modern AI systems to financial documents (filings, transcripts, etc)"
-    ],
-    "posted": "2026-10-13T02:19:01.311Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:4424411c-5996-41a4-b723-f6b126c0a7e4",
     "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
     "company": "n8n",
     "companyDomain": "n8n.io",
-    "role": "Lead Deployment Strategist - EMEA",
+    "role": "Manager, Deployment Strategists - EMEA",
     "applyUrl": "https://www.landed.jobs/jobs/4424411c-5996-41a4-b723-f6b126c0a7e4?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A4424411c-5996-41a4-b723-f6b126c0a7e4",
     "location": "🌐 Remote (Germany, Norway, Estonia +22)",
     "locations": [
@@ -3913,7 +3778,6 @@
     "applyUrl": "https://www.landed.jobs/jobs/3706c434-817b-4c10-9870-340c87a4a6b7?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A3706c434-817b-4c10-9870-340c87a4a6b7",
     "location": "🌐 Remote (UK)",
     "locations": [
-      "London, UK",
       "Cardiff, UK"
     ],
     "remote": "remote",
@@ -4172,6 +4036,106 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:a1771039-34bf-4884-a656-e9c849421e25",
+    "companyId": "company_adf98607e8edda81fc458f5403251562",
+    "company": "SecureBio",
+    "companyDomain": "securebio.org",
+    "role": "Principal Scientist, Laboratory R&D Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/a1771039-34bf-4884-a656-e9c849421e25?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa1771039-34bf-4884-a656-e9c849421e25",
+    "location": "Cambridge",
+    "locations": [
+      "Cambridge"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "research_science",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-22T19:25:09.343Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:278d5740-cb62-4f7f-a326-a52d4ecdc7c5",
+    "companyId": "company_f17098b1e27e76ed44513188e5e583f1",
+    "company": "Virtusa",
+    "companyDomain": "virtusa.com",
+    "role": "Business Analyst - Domestic Wholesale",
+    "applyUrl": "https://www.landed.jobs/jobs/278d5740-cb62-4f7f-a326-a52d4ecdc7c5?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A278d5740-cb62-4f7f-a326-a52d4ecdc7c5",
+    "location": "Qatar",
+    "locations": [
+      "Qatar"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:43e56901-faa5-417f-a5c0-01b516f247e1",
+    "companyId": "company_f17098b1e27e76ed44513188e5e583f1",
+    "company": "Virtusa",
+    "companyDomain": "virtusa.com",
+    "role": "Business Analyst - Sector Solution MNC",
+    "applyUrl": "https://www.landed.jobs/jobs/43e56901-faa5-417f-a5c0-01b516f247e1?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A43e56901-faa5-417f-a5c0-01b516f247e1",
+    "location": "Qatar",
+    "locations": [
+      "Qatar"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:886472de-4dde-4529-8e6c-e9b3fec524fc",
+    "companyId": "company_f17098b1e27e76ed44513188e5e583f1",
+    "company": "Virtusa",
+    "companyDomain": "virtusa.com",
+    "role": "Business Analyst - Retail Wealth",
+    "applyUrl": "https://www.landed.jobs/jobs/886472de-4dde-4529-8e6c-e9b3fec524fc?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A886472de-4dde-4529-8e6c-e9b3fec524fc",
+    "location": "Qatar",
+    "locations": [
+      "Qatar"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "data_science_analytics",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b23f69b2-4a36-4790-b73a-c66b8e7f5772",
+    "companyId": "company_f17098b1e27e76ed44513188e5e583f1",
+    "company": "Virtusa",
+    "companyDomain": "virtusa.com",
+    "role": "Business Analyst - Sector Solution - FDI & Co-lending",
+    "applyUrl": "https://www.landed.jobs/jobs/b23f69b2-4a36-4790-b73a-c66b8e7f5772?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab23f69b2-4a36-4790-b73a-c66b8e7f5772",
+    "location": "Qatar",
+    "locations": [
+      "Qatar"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-18T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:2de22b35-711b-4a22-ad48-a85a680ac757",
     "companyId": "company_7759f2929c547d2bcc08914b4c326a94",
     "company": "Scope AI",
@@ -4194,6 +4158,48 @@
     ],
     "posted": "2026-11-16T11:44:20.412Z",
     "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1ff21e42-d1ab-47c4-a296-9736a15f3c5c",
+    "companyId": "company_adf98607e8edda81fc458f5403251562",
+    "company": "SecureBio",
+    "companyDomain": "securebio.org",
+    "role": "Senior Research Scientist, Modeling & System Design",
+    "applyUrl": "https://www.landed.jobs/jobs/1ff21e42-d1ab-47c4-a296-9736a15f3c5c?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1ff21e42-d1ab-47c4-a296-9736a15f3c5c",
+    "location": "Cambridge",
+    "locations": [
+      "Cambridge"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-13T16:43:29.693Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b358c92b-e80c-45a9-b159-d39c7afcdeff",
+    "companyId": "company_adf98607e8edda81fc458f5403251562",
+    "company": "SecureBio",
+    "companyDomain": "securebio.org",
+    "role": "Research Associate",
+    "applyUrl": "https://www.landed.jobs/jobs/b358c92b-e80c-45a9-b159-d39c7afcdeff?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab358c92b-e80c-45a9-b159-d39c7afcdeff",
+    "location": "Cambridge",
+    "locations": [
+      "Cambridge"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "research_science",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-11T15:59:18.113Z",
+    "companyTier": "U",
     "companyBadges": []
   },
   {
@@ -4237,6 +4243,29 @@
     "companyBadges": [
       "Pre-seed"
     ]
+  },
+  {
+    "dedupeKey": "job:89f20c5e-7828-4466-8a4a-fa5362fd4b6a",
+    "companyId": "company_027fb8f175c90e3e84dc67dff3083e89",
+    "company": "Pivotal Research",
+    "companyDomain": "pivotal-research.org",
+    "role": "Automations Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/89f20c5e-7828-4466-8a4a-fa5362fd4b6a?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A89f20c5e-7828-4466-8a4a-fa5362fd4b6a",
+    "location": "London, UK",
+    "locations": [
+      "London, UK"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "ai_machine_learning",
+    "level": "staff",
+    "skills": [
+      "large language models",
+      "AI agents"
+    ],
+    "posted": "2026-11-07T11:08:44.034Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:982c65e0-3350-4138-b6ad-01ed98dc6407",
@@ -4737,34 +4766,6 @@
     ]
   },
   {
-    "dedupeKey": "job:e4972ad0-c751-404f-a860-3b863af70dad",
-    "companyId": "company_5e744050a029665c7b59d7c57ca0fa28",
-    "company": "KERNEL",
-    "companyDomain": "kernel.sh",
-    "role": "Engineering Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/e4972ad0-c751-404f-a860-3b863af70dad?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ae4972ad0-c751-404f-a860-3b863af70dad",
-    "location": "🌐 Remote (UK)",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "NodeJS",
-      "Postgres",
-      "TypeScript",
-      "Kubernetes",
-      "distributed systems"
-    ],
-    "posted": "2026-10-27T10:23:35.296Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:ab3eff1b-ea8d-4931-80ac-5ebb5dd1107b",
     "companyId": "company_d9326b4a69e04dee2e0277a872bf397f",
     "company": "amo",
@@ -4816,37 +4817,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:80ac2901-32ca-4b26-bc13-5f332e9f464b",
-    "companyId": "company_5e744050a029665c7b59d7c57ca0fa28",
-    "company": "KERNEL",
-    "companyDomain": "kernel.sh",
-    "role": "Engineering Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/80ac2901-32ca-4b26-bc13-5f332e9f464b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A80ac2901-32ca-4b26-bc13-5f332e9f464b",
-    "location": "🌐 Remote (UK)",
-    "locations": [
-      "London, UK"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "software engineering",
-      "distributed systems",
-      "NodeJS",
-      "Postgres",
-      "TypeScript",
-      "Kubernetes",
-      "Data Engineering",
-      "ML Engineering"
-    ],
-    "posted": "2026-10-21T19:31:44.729Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:b488e247-fa3e-4c41-9b18-51564e68a0e7",
     "companyId": "company_b94c24534fc9d382662206f7e053619a",
     "company": "Quantum Motion",
@@ -4893,29 +4863,6 @@
     "companyBadges": [
       "Series B"
     ]
-  },
-  {
-    "dedupeKey": "job:08337413-7dd4-4dad-a293-8cab34b8a213",
-    "companyId": "company_f02b24ef45d56c77442af753b95e36f1",
-    "company": "adjoe",
-    "companyDomain": "adjoe.io",
-    "role": "Product Owner - Mobile Integrations (f/m/d)",
-    "applyUrl": "https://www.landed.jobs/jobs/08337413-7dd4-4dad-a293-8cab34b8a213?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A08337413-7dd4-4dad-a293-8cab34b8a213",
-    "location": "Hamburg, Germany",
-    "locations": [
-      "Hamburg, Germany"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [
-      "A/B testing and experimentation",
-      "SDK architecture"
-    ],
-    "posted": "2026-10-20T13:42:31.523Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:88493d75-11d6-4a61-86ab-95417ced546d",
