@@ -1,5 +1,56 @@
 [
   {
+    "dedupeKey": "job:439dc0d8-dd4d-49de-9d7f-e77dfc665701",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)",
+    "applyUrl": "https://www.landed.jobs/jobs/439dc0d8-dd4d-49de-9d7f-e77dfc665701?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A439dc0d8-dd4d-49de-9d7f-e77dfc665701",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-15T00:09:46.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:96c6f9f8-7b00-4e68-b8bb-0088845de94e",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Staff+ Research Engineer, RL Data",
+    "applyUrl": "https://www.landed.jobs/jobs/96c6f9f8-7b00-4e68-b8bb-0088845de94e?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A96c6f9f8-7b00-4e68-b8bb-0088845de94e",
+    "location": "San Francisco, CA · US",
+    "locations": [
+      "San Francisco, CA",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "staff",
+    "skills": [
+      "large language models"
+    ],
+    "posted": "2026-12-14T14:59:08.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:40b22493-77d2-4fd9-88e8-f4e693b14583",
     "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
     "company": "Anthropic",
@@ -197,32 +248,6 @@
     ]
   },
   {
-    "dedupeKey": "job:055bf344-d0b9-41a8-994f-29306f8267b5",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Research Engineer / Scientist, Pretraining Alignment",
-    "applyUrl": "https://www.landed.jobs/jobs/055bf344-d0b9-41a8-994f-29306f8267b5?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A055bf344-d0b9-41a8-994f-29306f8267b5",
-    "location": "New York City, NY +3",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA",
-      "Seattle, WA",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "research_science",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-09T00:30:24.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:31ac224a-d8d0-4d48-9ca2-acd0aacbfa98",
     "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
     "company": "Palo Alto Networks",
@@ -254,34 +279,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:330220a6-a886-42f0-a2b5-fd10ec55b680",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Web Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/330220a6-a886-42f0-a2b5-fd10ec55b680?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A330220a6-a886-42f0-a2b5-fd10ec55b680",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "",
-    "skills": [
-      "A/B testing",
-      "JavaScript"
-    ],
-    "posted": "2026-12-08T22:29:09.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
     ]
   },
   {
@@ -876,6 +873,151 @@
     ]
   },
   {
+    "dedupeKey": "job:745f0eef-6909-4c77-822e-2a6a0dbb23b6",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Exterior Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/745f0eef-6909-4c77-822e-2a6a0dbb23b6?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A745f0eef-6909-4c77-822e-2a6a0dbb23b6",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T16:33:26.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1d0f0cd3-9cfe-4c24-90bc-1c506ee78414",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Systems Integration Engineer, IVI Software",
+    "applyUrl": "https://www.landed.jobs/jobs/1d0f0cd3-9cfe-4c24-90bc-1c506ee78414?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1d0f0cd3-9cfe-4c24-90bc-1c506ee78414",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "CI/CD"
+    ],
+    "posted": "2026-12-15T16:07:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2426464b-65b6-46fc-8fe3-53c53a6fdda4",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Staff Systems Engineer, IVI Software",
+    "applyUrl": "https://www.landed.jobs/jobs/2426464b-65b6-46fc-8fe3-53c53a6fdda4?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2426464b-65b6-46fc-8fe3-53c53a6fdda4",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-15T16:04:10.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c0a37883-e2cd-4335-9587-a45fb1a8e51c",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Staff Software Test Automation Engineer, Camera/ADAS",
+    "applyUrl": "https://www.landed.jobs/jobs/c0a37883-e2cd-4335-9587-a45fb1a8e51c?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ac0a37883-e2cd-4335-9587-a45fb1a8e51c",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "CI/CD",
+      "Docker"
+    ],
+    "posted": "2026-12-15T16:01:27.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:60e4a7c9-f7dd-49da-ab2f-691d55b20b76",
+    "companyId": "company_1e53939f69e16a922c369e8ceeaf3f78",
+    "company": "OpenArt AI",
+    "companyDomain": "openart.ai",
+    "role": "Senior/Staff Software Engineer, Agent",
+    "applyUrl": "https://www.landed.jobs/jobs/60e4a7c9-f7dd-49da-ab2f-691d55b20b76?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A60e4a7c9-f7dd-49da-ab2f-691d55b20b76",
+    "location": "San Carlos, CA",
+    "locations": [
+      "San Carlos, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "LLM-powered agents",
+      "agent architecture",
+      "tool use",
+      "context/memory management",
+      "multi-step planning",
+      "sub-agent orchestration",
+      "long-running workflows",
+      "system design",
+      "data modeling",
+      "MCP servers",
+      "CLI tooling",
+      "React/Next.js"
+    ],
+    "posted": "2026-12-15T01:48:28.375Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:8a6c3495-d4a1-4ac8-bb7c-e10c2425416b",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Staff Software Test Automation Engineer – Mapping",
+    "applyUrl": "https://www.landed.jobs/jobs/8a6c3495-d4a1-4ac8-bb7c-e10c2425416b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A8a6c3495-d4a1-4ac8-bb7c-e10c2425416b",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "CI/CD",
+      "Docker"
+    ],
+    "posted": "2026-12-14T23:00:51.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:a0b17c42-7d79-4ebd-9e04-360a978ffffa",
     "companyId": "company_ffadb009c5777344ba8a3ba24ec6fe19",
     "company": "Buck Institute",
@@ -949,28 +1091,6 @@
     ]
   },
   {
-    "dedupeKey": "job:ee71b8b6-349c-4dd6-b83f-858902257609",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "DAT Feature and Software Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ee71b8b6-349c-4dd6-b83f-858902257609?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aee71b8b6-349c-4dd6-b83f-858902257609",
-    "location": "Dearborn, MI",
-    "locations": [
-      "Dearborn, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-11T15:08:56.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:d9998243-7634-4adc-9aea-8fe34b161a25",
     "companyId": "company_7bf8fa2643c1197c749dba966aed0a85",
     "company": "CACI International",
@@ -1024,63 +1144,6 @@
     "companyBadges": [
       "Series A"
     ]
-  },
-  {
-    "dedupeKey": "job:60e4a7c9-f7dd-49da-ab2f-691d55b20b76",
-    "companyId": "company_1e53939f69e16a922c369e8ceeaf3f78",
-    "company": "OpenArt AI",
-    "companyDomain": "openart.ai",
-    "role": "Senior/Staff Software Engineer, Agent",
-    "applyUrl": "https://www.landed.jobs/jobs/60e4a7c9-f7dd-49da-ab2f-691d55b20b76?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A60e4a7c9-f7dd-49da-ab2f-691d55b20b76",
-    "location": "San Carlos, CA",
-    "locations": [
-      "San Carlos, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "LLM-powered agents",
-      "agent architecture",
-      "tool use",
-      "context/memory management",
-      "multi-step planning",
-      "sub-agent orchestration",
-      "long-running workflows",
-      "system design",
-      "data modeling",
-      "MCP servers",
-      "CLI tooling",
-      "React/Next.js"
-    ],
-    "posted": "2026-12-10T21:19:37.160Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:1031405c-ba6e-44a5-baae-d7fccf55a0ef",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Sr. Range and Performance SW Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/1031405c-ba6e-44a5-baae-d7fccf55a0ef?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1031405c-ba6e-44a5-baae-d7fccf55a0ef",
-    "location": "Long Beach, CA",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-12-10T19:34:05.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:fee28c54-d3f3-436f-b1f0-632c18b11d38",
@@ -1146,31 +1209,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:1cc68a3d-faf8-4914-946b-0db17307a337",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "AI Evaluation and Data Quality Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/1cc68a3d-faf8-4914-946b-0db17307a337?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1cc68a3d-faf8-4914-946b-0db17307a337",
-    "location": "Redford, MI",
-    "locations": [
-      "Redford, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "mid",
-    "skills": [
-      "AI agents",
-      "Python",
-      "SQL",
-      "LLM"
-    ],
-    "posted": "2026-12-09T18:27:42.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:97bd37a6-e618-4a07-9286-4146cf77f7ca",
     "companyId": "company_ece3002b5d82466da16d037689a64b5a",
     "company": "Wafer",
@@ -1216,52 +1254,31 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:d6f575e7-b087-4256-a27c-a43810528118",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Embedded Software Engineer-Audio",
-    "applyUrl": "https://www.landed.jobs/jobs/d6f575e7-b087-4256-a27c-a43810528118?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ad6f575e7-b087-4256-a27c-a43810528118",
-    "location": "Dearborn, MI",
+    "dedupeKey": "job:e3642947-f59c-41bc-9c68-089b4ee3f29b",
+    "companyId": "company_b1ee0618fb7ac10a760e77422892b9c8",
+    "company": "Allegiant Air",
+    "companyDomain": "allegiantair.com",
+    "role": "Business Intelligence Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/e3642947-f59c-41bc-9c68-089b4ee3f29b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ae3642947-f59c-41bc-9c68-089b4ee3f29b",
+    "location": "Las Vegas, NV · Minneapolis, MN",
     "locations": [
-      "Dearborn, MI"
+      "Las Vegas, NV",
+      "Minneapolis, MN"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
-    "family": "software_engineering",
-    "level": "mid",
+    "family": "data_science_analytics",
+    "level": "",
     "skills": [
-      "Java",
-      "Kotlin",
-      "C++"
+      "SQL",
+      "Tableau",
+      "Python"
     ],
-    "posted": "2026-12-08T15:55:28.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:51d50c59-bbfc-4000-bbf5-f208c2d4907a",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "BMS HIL Test Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/51d50c59-bbfc-4000-bbf5-f208c2d4907a?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A51d50c59-bbfc-4000-bbf5-f208c2d4907a",
-    "location": "Long Beach, CA",
-    "locations": [
-      "Long Beach, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "CI/CD",
-      "C++"
-    ],
-    "posted": "2026-12-08T00:47:55.000Z",
-    "companyTier": "U",
-    "companyBadges": []
+    "posted": "2026-12-08T20:48:46.168Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Public"
+    ]
   },
   {
     "dedupeKey": "job:914ca852-aac8-45f5-8365-5eb6d334ef07",
@@ -1340,6 +1357,29 @@
     "companyTier": "C",
     "companyBadges": [
       "$10B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bcf92931-7f3e-4ce3-bd23-a2e28d2226a8",
+    "companyId": "company_b1ee0618fb7ac10a760e77422892b9c8",
+    "company": "Allegiant Air",
+    "companyDomain": "allegiantair.com",
+    "role": "Manager, Planning & Revenue Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/bcf92931-7f3e-4ce3-bd23-a2e28d2226a8?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Abcf92931-7f3e-4ce3-bd23-a2e28d2226a8",
+    "location": "Las Vegas, NV · Minneapolis, MN",
+    "locations": [
+      "Las Vegas, NV",
+      "Minneapolis, MN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T23:54:39.643Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -3615,33 +3655,6 @@
     "companyBadges": [
       "$1B valuation",
       "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:6e88b2c7-0fec-47e2-879e-9bfe75047f11",
-    "companyId": "company_f40d1a64d5fd3d48ff287b90940ae283",
-    "company": "Aaru",
-    "companyDomain": "aaru.com",
-    "role": "Design Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6e88b2c7-0fec-47e2-879e-9bfe75047f11?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A6e88b2c7-0fec-47e2-879e-9bfe75047f11",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "front-end code",
-      "interaction and visual design judgment",
-      "design system"
-    ],
-    "posted": "2026-10-15T14:06:30.025Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$1B valuation"
     ]
   },
   {
