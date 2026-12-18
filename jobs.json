@@ -1,5 +1,129 @@
 [
   {
+    "dedupeKey": "job:bffdd1fe-0bbe-4ebb-8965-66d200eb16f9",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Research Scientist, Life Sciences (Infectious Disease)",
+    "applyUrl": "https://www.landed.jobs/jobs/bffdd1fe-0bbe-4ebb-8965-66d200eb16f9?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Abffdd1fe-0bbe-4ebb-8965-66d200eb16f9",
+    "location": "San Francisco, CA +2",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "research_science",
+    "level": "",
+    "skills": [
+      "Python",
+      "large language models"
+    ],
+    "posted": "2026-12-16T20:21:40.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:fe27df70-bea9-4343-94d1-ea249d3af7cb",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Legal Operations Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/fe27df70-bea9-4343-94d1-ea249d3af7cb?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Afe27df70-bea9-4343-94d1-ea249d3af7cb",
+    "location": "San Francisco, CA · US",
+    "locations": [
+      "San Francisco, CA",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "Rust",
+      "LLM"
+    ],
+    "posted": "2026-12-15T23:16:24.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:04a38f94-9165-40a4-9ee9-a41a61b29cd7",
+    "companyId": "company_eae8f9a4edd28bb7aeab7956056f67cb",
+    "company": "Reflection",
+    "companyDomain": "reflection.ai",
+    "role": "MTS, IT Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/04a38f94-9165-40a4-9ee9-a41a61b29cd7?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A04a38f94-9165-40a4-9ee9-a41a61b29cd7",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "Tier 1 and Tier 2 IT support",
+      "macOS",
+      "Windows",
+      "Rippling",
+      "Okta",
+      "SSO",
+      "Jamf",
+      "Kandji",
+      "JumpCloud",
+      "Google Workspace",
+      "Slack",
+      "Jira"
+    ],
+    "posted": "2026-12-15T16:32:01.114Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3b72ebab-eed6-4a17-af21-3cd2e3274908",
+    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
+    "company": "Anthropic",
+    "companyDomain": "anthropic.com",
+    "role": "Staff+ Software Engineer, Developer Experience",
+    "applyUrl": "https://www.landed.jobs/jobs/3b72ebab-eed6-4a17-af21-3cd2e3274908?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A3b72ebab-eed6-4a17-af21-3cd2e3274908",
+    "location": "San Francisco, CA +3",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY",
+      "Seattle, WA",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "AI agents",
+      "LLMs"
+    ],
+    "posted": "2026-12-15T05:39:44.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$965B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:439dc0d8-dd4d-49de-9d7f-e77dfc665701",
     "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
     "company": "Anthropic",
@@ -44,60 +168,6 @@
       "large language models"
     ],
     "posted": "2026-12-14T14:59:08.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:40b22493-77d2-4fd9-88e8-f4e693b14583",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Product Manager, Compute",
-    "applyUrl": "https://www.landed.jobs/jobs/40b22493-77d2-4fd9-88e8-f4e693b14583?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A40b22493-77d2-4fd9-88e8-f4e693b14583",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "Kubernetes"
-    ],
-    "posted": "2026-12-11T18:39:10.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c8c04e4a-f6fe-484c-8181-a84aac2005f6",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Applied AI Engineering Manager, Beneficial Deployments, Life Sciences (AI in Molecular Design)",
-    "applyUrl": "https://www.landed.jobs/jobs/c8c04e4a-f6fe-484c-8181-a84aac2005f6?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ac8c04e4a-f6fe-484c-8181-a84aac2005f6",
-    "location": "San Francisco, CA +2",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-10T05:53:17.000Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Hot 200",
@@ -171,33 +241,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a5756ed3-fdd1-4c89-96da-f16c1fcd3199",
-    "companyId": "company_d318762d9a7b1ecbb23619b165e3fabe",
-    "company": "Anthropic",
-    "companyDomain": "anthropic.com",
-    "role": "Engineering Manager, Multi-Agent Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/a5756ed3-fdd1-4c89-96da-f16c1fcd3199?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa5756ed3-fdd1-4c89-96da-f16c1fcd3199",
-    "location": "San Francisco, CA · US",
-    "locations": [
-      "San Francisco, CA",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "distributed systems",
-      "LLM"
-    ],
-    "posted": "2026-12-09T20:13:46.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$965B valuation"
     ]
   },
   {
@@ -664,75 +707,6 @@
     ]
   },
   {
-    "dedupeKey": "job:47676119-8bcc-4e20-8cbc-67c1523e86bf",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Software Engineer, Distributed Systems",
-    "applyUrl": "https://www.landed.jobs/jobs/47676119-8bcc-4e20-8cbc-67c1523e86bf?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A47676119-8bcc-4e20-8cbc-67c1523e86bf",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Go",
-      "C++",
-      "containerization",
-      "orchestration",
-      "distributed compute frameworks",
-      "network programming",
-      "load balancing",
-      "distributed storage systems",
-      "GPUs",
-      "TPUs"
-    ],
-    "posted": "2026-11-17T03:02:18.982Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:ed45e23b-6546-46cc-9fa1-7a194bed7f7f",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Software Engineer, Data Infrastructure",
-    "applyUrl": "https://www.landed.jobs/jobs/ed45e23b-6546-46cc-9fa1-7a194bed7f7f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aed45e23b-6546-46cc-9fa1-7a194bed7f7f",
-    "location": "San Francisco, CA · New York City, NY",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "",
-    "skills": [
-      "Python",
-      "Rust",
-      "Apache Spark",
-      "Ray",
-      "Kafka",
-      "dbt",
-      "Terraform",
-      "Airflow"
-    ],
-    "posted": "2026-11-16T19:46:28.895Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:f18ca993-0d0e-4409-a952-c537489e8721",
     "companyId": "company_5030c801b66d5206933058eb7c9ad864",
     "company": "Terranox AI",
@@ -873,6 +847,143 @@
     ]
   },
   {
+    "dedupeKey": "job:0b724c5f-dff5-4259-8e6f-4618fdcf858b",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Audio Validation Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0b724c5f-dff5-4259-8e6f-4618fdcf858b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0b724c5f-dff5-4259-8e6f-4618fdcf858b",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-17T16:54:15.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:07c98608-ee59-44e8-b3c4-fa90554abaa6",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Embedded Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/07c98608-ee59-44e8-b3c4-fa90554abaa6?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A07c98608-ee59-44e8-b3c4-fa90554abaa6",
+    "location": "Allen Park, MI",
+    "locations": [
+      "Allen Park, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "C++"
+    ],
+    "posted": "2026-12-17T16:51:48.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f339ea55-c2e9-470d-ac9a-bdb32c8b5b26",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "SAP Security Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/f339ea55-c2e9-470d-ac9a-bdb32c8b5b26?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Af339ea55-c2e9-470d-ac9a-bdb32c8b5b26",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "security",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-16T19:51:43.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:081d237b-658d-4497-a12a-5949fef28017",
+    "companyId": "company_1e53939f69e16a922c369e8ceeaf3f78",
+    "company": "OpenArt AI",
+    "companyDomain": "openart.ai",
+    "role": "Data Scientist (B2B)",
+    "applyUrl": "https://www.landed.jobs/jobs/081d237b-658d-4497-a12a-5949fef28017?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A081d237b-658d-4497-a12a-5949fef28017",
+    "location": "San Carlos, CA",
+    "locations": [
+      "San Carlos, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [
+      "go",
+      "outbound sales",
+      "BigQuery",
+      "Salesforce",
+      "HubSpot"
+    ],
+    "posted": "2026-12-16T17:47:29.054Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:94ed64d3-1c4f-4786-8754-76aeddd8977e",
+    "companyId": "company_59664f992524c1a4108c269c6e58ce14",
+    "company": "ScorePlay",
+    "companyDomain": "scoreplay.io",
+    "role": "Forward Deployed Engineer - Internship (NYC)",
+    "applyUrl": "https://www.landed.jobs/jobs/94ed64d3-1c4f-4786-8754-76aeddd8977e?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A94ed64d3-1c4f-4786-8754-76aeddd8977e",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-16T15:43:44.137Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:b7ac7c42-0a32-4762-a078-fbe0360d2d0d",
+    "companyId": "company_07144635779398603c6bf5416d0bad12",
+    "company": "Voltai",
+    "companyDomain": "voltai.com",
+    "role": "Machine Learning Engineer, Physics Simulation",
+    "applyUrl": "https://www.landed.jobs/jobs/b7ac7c42-0a32-4762-a078-fbe0360d2d0d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab7ac7c42-0a32-4762-a078-fbe0360d2d0d",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "ai_machine_learning",
+    "level": "",
+    "skills": [
+      "AI agents",
+      "multi-GPU",
+      "Python",
+      "PyTorch"
+    ],
+    "posted": "2026-12-16T11:53:39.220Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:745f0eef-6909-4c77-822e-2a6a0dbb23b6",
     "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
     "company": "Ford",
@@ -915,50 +1026,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:2426464b-65b6-46fc-8fe3-53c53a6fdda4",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Senior Staff Systems Engineer, IVI Software",
-    "applyUrl": "https://www.landed.jobs/jobs/2426464b-65b6-46fc-8fe3-53c53a6fdda4?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2426464b-65b6-46fc-8fe3-53c53a6fdda4",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-15T16:04:10.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:c0a37883-e2cd-4335-9587-a45fb1a8e51c",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Staff Software Test Automation Engineer, Camera/ADAS",
-    "applyUrl": "https://www.landed.jobs/jobs/c0a37883-e2cd-4335-9587-a45fb1a8e51c?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ac0a37883-e2cd-4335-9587-a45fb1a8e51c",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "CI/CD",
-      "Docker"
-    ],
-    "posted": "2026-12-15T16:01:27.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:60e4a7c9-f7dd-49da-ab2f-691d55b20b76",
     "companyId": "company_1e53939f69e16a922c369e8ceeaf3f78",
     "company": "OpenArt AI",
@@ -992,30 +1059,6 @@
     "companyBadges": [
       "Series A"
     ]
-  },
-  {
-    "dedupeKey": "job:8a6c3495-d4a1-4ac8-bb7c-e10c2425416b",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Staff Software Test Automation Engineer – Mapping",
-    "applyUrl": "https://www.landed.jobs/jobs/8a6c3495-d4a1-4ac8-bb7c-e10c2425416b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A8a6c3495-d4a1-4ac8-bb7c-e10c2425416b",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "CI/CD",
-      "Docker"
-    ],
-    "posted": "2026-12-14T23:00:51.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:a0b17c42-7d79-4ebd-9e04-360a978ffffa",
@@ -1470,22 +1513,32 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:480ab4d4-fa8e-40ec-ac26-f112e828bbec",
-    "companyId": "company_7205e135c5bca1fa910c68831dd245a5",
-    "company": "Psomagen, Inc.",
-    "companyDomain": "psomagen.com",
-    "role": "Biomedical Laboratory Technologist",
-    "applyUrl": "https://www.landed.jobs/jobs/480ab4d4-fa8e-40ec-ac26-f112e828bbec?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A480ab4d4-fa8e-40ec-ac26-f112e828bbec",
-    "location": "Rockville, MD",
+    "dedupeKey": "job:1d66233c-2656-4df5-ad8f-0f4bcec3843d",
+    "companyId": "company_f9736496533e6a98c473ad46b24fbc58",
+    "company": "Ntst",
+    "companyDomain": "ntst.com",
+    "role": "Software Architect-(Onsite) Overland Park, KS",
+    "applyUrl": "https://www.landed.jobs/jobs/1d66233c-2656-4df5-ad8f-0f4bcec3843d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A1d66233c-2656-4df5-ad8f-0f4bcec3843d",
+    "location": "Overland Park, KS",
     "locations": [
-      "Rockville, MD"
+      "Overland Park, KS"
     ],
     "remote": "",
     "region": "us",
-    "family": "research_science",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-01T14:49:25.288Z",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "TypeScript",
+      "JavaScript",
+      "Java",
+      "React",
+      "Angular",
+      ".Net",
+      "SQL",
+      "Postgres",
+      "MySQL"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -1699,6 +1752,75 @@
     "posted": "2026-11-17T14:21:48.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:47676119-8bcc-4e20-8cbc-67c1523e86bf",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Software Engineer, Distributed Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/47676119-8bcc-4e20-8cbc-67c1523e86bf?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A47676119-8bcc-4e20-8cbc-67c1523e86bf",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Go",
+      "C++",
+      "containerization",
+      "orchestration",
+      "distributed compute frameworks",
+      "network programming",
+      "load balancing",
+      "distributed storage systems",
+      "GPUs",
+      "TPUs"
+    ],
+    "posted": "2026-11-17T03:02:18.982Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$10B valuation",
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:ed45e23b-6546-46cc-9fa1-7a194bed7f7f",
+    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
+    "company": "Thinking Machines Lab",
+    "companyDomain": "thinkingmachines.ai",
+    "role": "Software Engineer, Data Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/ed45e23b-6546-46cc-9fa1-7a194bed7f7f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aed45e23b-6546-46cc-9fa1-7a194bed7f7f",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "Python",
+      "Rust",
+      "Apache Spark",
+      "Ray",
+      "Kafka",
+      "dbt",
+      "Terraform",
+      "Airflow"
+    ],
+    "posted": "2026-11-16T19:46:28.895Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$10B valuation",
+      "Seed"
+    ]
   },
   {
     "dedupeKey": "job:77f80c2a-9961-4ccf-a3fc-a111cf9bd82f",
@@ -2339,38 +2461,6 @@
     ]
   },
   {
-    "dedupeKey": "job:053d9471-7bd7-4e1c-8699-85b30b855a9b",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "AI Biologist - Genetic Medicines",
-    "applyUrl": "https://www.landed.jobs/jobs/053d9471-7bd7-4e1c-8699-85b30b855a9b?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A053d9471-7bd7-4e1c-8699-85b30b855a9b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "gene therapy",
-      "gene editing",
-      "RNA therapeutics",
-      "drug design",
-      "drug screening",
-      "delivery optimization",
-      "IND-enabling study design",
-      "GLP toxicology",
-      "FDA/EMA"
-    ],
-    "posted": "2026-11-04T03:42:58.171Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:d58b5030-a54c-4f0c-9036-8c28ed005fa8",
     "companyId": "company_eae8f9a4edd28bb7aeab7956056f67cb",
     "company": "Reflection",
@@ -2522,37 +2612,6 @@
     ]
   },
   {
-    "dedupeKey": "job:e422f9d1-4ef4-42d4-ba34-e536cfe4fcb0",
-    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
-    "company": "LatchBio",
-    "companyDomain": "latch.bio",
-    "role": "AI Biologist - Immunology",
-    "applyUrl": "https://www.landed.jobs/jobs/e422f9d1-4ef4-42d4-ba34-e536cfe4fcb0?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ae422f9d1-4ef4-42d4-ba34-e536cfe4fcb0",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "R",
-      "biological data analysis",
-      "flow/mass cytometry",
-      "multiomics",
-      "functional assays",
-      "disease models",
-      "agentic coding systems"
-    ],
-    "posted": "2026-11-03T00:43:32.992Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -2676,28 +2735,6 @@
     ]
   },
   {
-    "dedupeKey": "job:193a1683-24d5-4bbe-93e4-9ed022d0454d",
-    "companyId": "company_1e53939f69e16a922c369e8ceeaf3f78",
-    "company": "OpenArt AI",
-    "companyDomain": "openart.ai",
-    "role": "Senior Product Designer — Agentic Creation",
-    "applyUrl": "https://www.landed.jobs/jobs/193a1683-24d5-4bbe-93e4-9ed022d0454d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A193a1683-24d5-4bbe-93e4-9ed022d0454d",
-    "location": "San Carlos, CA",
-    "locations": [
-      "San Carlos, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-02T20:25:32.916Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
     "dedupeKey": "job:fb10904c-1931-4446-92bb-fcbcb6890bcc",
     "companyId": "company_eae8f9a4edd28bb7aeab7956056f67cb",
     "company": "Reflection",
@@ -2778,6 +2815,30 @@
     "posted": "2026-10-31T01:16:32.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:af82d86f-63b9-4e93-b9e9-b6d2c4fddb6d",
+    "companyId": "company_5fd7336b68deb0018aec92865b0dcd8b",
+    "company": "LatchBio",
+    "companyDomain": "latch.bio",
+    "role": "AI Biologist - Drug Development",
+    "applyUrl": "https://www.landed.jobs/jobs/af82d86f-63b9-4e93-b9e9-b6d2c4fddb6d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aaf82d86f-63b9-4e93-b9e9-b6d2c4fddb6d",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "mid",
+    "skills": [
+      "AI agent"
+    ],
+    "posted": "2026-10-30T04:47:46.393Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
   },
   {
     "dedupeKey": "job:4d48aefe-8d57-4cf9-8ded-2c5d230cc5a7",
@@ -3702,6 +3763,32 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:10384faa-5e84-40eb-bf9c-c4d0aa81fcbd",
+    "companyId": "company_72019ebcd2e0a661c53cc04afa896191",
+    "company": "Sakana AI",
+    "companyDomain": "sakana.ai",
+    "role": "Applied Research Engineer (International Projects)",
+    "applyUrl": "https://www.landed.jobs/jobs/10384faa-5e84-40eb-bf9c-c4d0aa81fcbd?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A10384faa-5e84-40eb-bf9c-c4d0aa81fcbd",
+    "location": "Tokyo, Japan",
+    "locations": [
+      "Tokyo, Japan"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "LLMs",
+      "AI agents",
+      "Python"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series B"
     ]
   },
   {
