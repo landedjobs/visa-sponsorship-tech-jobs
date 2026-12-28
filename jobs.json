@@ -3216,210 +3216,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:a3d128c8-c9dd-430c-b9a0-05617bc0e1d8",
-    "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
-    "company": "Prime Intellect",
-    "companyDomain": "primeintellect.ai",
-    "role": "Member of Technical Staff - Security Eng.",
-    "applyUrl": "https://www.landed.jobs/jobs/a3d128c8-c9dd-430c-b9a0-05617bc0e1d8?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa3d128c8-c9dd-430c-b9a0-05617bc0e1d8",
-    "location": "US · San Francisco, CA",
-    "locations": [
-      "US",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "Linux",
-      "Kubernetes",
-      "networking",
-      "tenant isolation",
-      "security telemetry",
-      "audit trails",
-      "incident response",
-      "vulnerability prioritization and remediation",
-      "threat models",
-      "penetration tests",
-      "cloud IAM",
-      "container boundaries"
-    ],
-    "posted": "2026-10-29T12:30:58.552Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:e16a7911-2ca0-4f51-b8bd-557d3320a94f",
-    "companyId": "company_5a88a572032e02e5ba9bac726560bfe5",
-    "company": "Prime Intellect",
-    "companyDomain": "primeintellect.ai",
-    "role": "Member of Technical Staff - IT & Security Eng.",
-    "applyUrl": "https://www.landed.jobs/jobs/e16a7911-2ca0-4f51-b8bd-557d3320a94f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ae16a7911-2ca0-4f51-b8bd-557d3320a94f",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "staff",
-    "skills": [
-      "managed macOS devices, identity, SaaS tools, and office networks",
-      "built useful scripts, integrations, or automations that improved IT workflows",
-      "using AI tools to build and troubleshoot"
-    ],
-    "posted": "2026-10-29T12:30:24.937Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:852bf335-9eb0-466b-8cf7-9f458686a08f",
-    "companyId": "company_39f5584208c174b16a349b5e0d753a06",
-    "company": "Agave",
-    "companyDomain": "useagave.com",
-    "role": "Engineering Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/852bf335-9eb0-466b-8cf7-9f458686a08f?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A852bf335-9eb0-466b-8cf7-9f458686a08f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "back-end/full-stack engineering",
-      "cloud infrastructure",
-      "AWS",
-      "distributed systems",
-      "DB performance",
-      "memory",
-      "concurrency",
-      "third-party API failures"
-    ],
-    "posted": "2026-10-28T18:13:41.476Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W22"
-    ]
-  },
-  {
-    "dedupeKey": "job:782db6d8-2293-49be-a6f2-1a01ddd12033",
-    "companyId": "company_c6a7afc74a78d14738fac86da846ea23",
-    "company": "Nuance Labs",
-    "companyDomain": "nuancelabs.ai",
-    "role": "Member of Technical Staff — Product Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/782db6d8-2293-49be-a6f2-1a01ddd12033?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A782db6d8-2293-49be-a6f2-1a01ddd12033",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "APIs",
-      "SDKs",
-      "audio/video capture",
-      "real-time media",
-      "developer-facing products",
-      "tools for researchers"
-    ],
-    "posted": "2026-10-28T17:26:11.000Z",
-    "companyTier": "C",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b29a8fa6-ff06-4ae0-ae5f-aeb16cfedf4d",
-    "companyId": "company_8b6df6e85c1055be7bdde30f1fb4d177",
-    "company": "Mural Group",
-    "companyDomain": "themuralgroup.com",
-    "role": "Senior Software Engineer, Fintech Products",
-    "applyUrl": "https://www.landed.jobs/jobs/b29a8fa6-ff06-4ae0-ae5f-aeb16cfedf4d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab29a8fa6-ff06-4ae0-ae5f-aeb16cfedf4d",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "TypeScript",
-      "Node",
-      "PostgreSQL"
-    ],
-    "posted": "2026-10-28T02:34:17.111Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ee89ef39-914e-444e-9bd2-6f64fc7258c1",
-    "companyId": "company_8b6df6e85c1055be7bdde30f1fb4d177",
-    "company": "Mural Group",
-    "companyDomain": "themuralgroup.com",
-    "role": "Founding Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/ee89ef39-914e-444e-9bd2-6f64fc7258c1?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aee89ef39-914e-444e-9bd2-6f64fc7258c1",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "Figma"
-    ],
-    "posted": "2026-10-28T02:31:24.865Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:a5995c93-cc07-4a69-954e-2f1725750928",
-    "companyId": "company_35c950f8cc62e891728aff2c5bca0931",
-    "company": "Thinking Machines Lab",
-    "companyDomain": "thinkingmachines.ai",
-    "role": "Software Engineer, Privacy & Data Governance",
-    "applyUrl": "https://www.landed.jobs/jobs/a5995c93-cc07-4a69-954e-2f1725750928?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Aa5995c93-cc07-4a69-954e-2f1725750928",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "data classification tagging",
-      "retention jobs",
-      "deletion pipelines",
-      "data classifiers",
-      "policy-as-code",
-      "CI checks",
-      "pipeline enforcement",
-      "data lineage",
-      "metadata",
-      "policy-engine tooling",
-      "large-scale deletion and retention systems"
-    ],
-    "posted": "2026-10-27T18:52:00.446Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$10B valuation",
-      "Seed"
-    ]
-  },
-  {
     "dedupeKey": "job:4424411c-5996-41a4-b723-f6b126c0a7e4",
     "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
     "company": "n8n",
@@ -3493,6 +3289,33 @@
     ]
   },
   {
+    "dedupeKey": "job:e1a53331-023b-4a94-9b38-8d10610e4afc",
+    "companyId": "company_340f419bc9f7f27274f4c7007ed09c0d",
+    "company": "Thales",
+    "companyDomain": "thalesgroup.com",
+    "role": "Software Engineer C++ (SMU team)",
+    "applyUrl": "https://www.landed.jobs/jobs/e1a53331-023b-4a94-9b38-8d10610e4afc?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ae1a53331-023b-4a94-9b38-8d10610e4afc",
+    "location": "Hengelo",
+    "locations": [
+      "Hengelo"
+    ],
+    "remote": "hybrid",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "C++",
+      "C",
+      "Real-Time Software development",
+      "Java"
+    ],
+    "posted": "2026-12-11T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:613594a0-7b8d-48da-9b05-26f784b94a0e",
     "companyId": "company_f3cb707996782ed0922e2cb5b5988871",
     "company": "Cosine",
@@ -3514,31 +3337,6 @@
     "companyTier": "B",
     "companyBadges": [
       "YC W23",
-      "Seed"
-    ]
-  },
-  {
-    "dedupeKey": "job:dd40b6be-a2d8-450a-bc45-7103a6d78476",
-    "companyId": "company_153405fefd6d323613944b75c90d11e8",
-    "company": "Dataleap (YC S24)",
-    "companyDomain": "dataleap.ai",
-    "role": "Founding Engineer (Platform/Backend)",
-    "applyUrl": "https://www.landed.jobs/jobs/dd40b6be-a2d8-450a-bc45-7103a6d78476?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Add40b6be-a2d8-450a-bc45-7103a6d78476",
-    "location": "Munich, Germany",
-    "locations": [
-      "Munich, Germany"
-    ],
-    "remote": "",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "Go"
-    ],
-    "posted": "2026-11-26T00:43:01.849Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S24",
       "Seed"
     ]
   },
@@ -3768,6 +3566,31 @@
     "posted": "2026-12-02T18:30:00.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:dd40b6be-a2d8-450a-bc45-7103a6d78476",
+    "companyId": "company_153405fefd6d323613944b75c90d11e8",
+    "company": "Dataleap (YC S24)",
+    "companyDomain": "dataleap.ai",
+    "role": "Founding Engineer (Platform/Backend)",
+    "applyUrl": "https://www.landed.jobs/jobs/dd40b6be-a2d8-450a-bc45-7103a6d78476?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Add40b6be-a2d8-450a-bc45-7103a6d78476",
+    "location": "Munich, Germany",
+    "locations": [
+      "Munich, Germany"
+    ],
+    "remote": "",
+    "region": "world",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Go"
+    ],
+    "posted": "2026-11-26T00:43:01.849Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC S24",
+      "Seed"
+    ]
   },
   {
     "dedupeKey": "job:36928770-0e74-48bf-9263-5e2804f25217",
@@ -4406,144 +4229,6 @@
     "companyBadges": [
       "TrueUp Cloud Infra 50",
       "$2.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:88e93dcc-71fe-4136-8c89-484a42a20eff",
-    "companyId": "company_d08a0f0f4eb191e0efb67e32573b80c9",
-    "company": "Wheely",
-    "companyDomain": "wheely.com",
-    "role": "Staff Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/88e93dcc-71fe-4136-8c89-484a42a20eff?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A88e93dcc-71fe-4136-8c89-484a42a20eff",
-    "location": "London, UK · Nicosia, Cyprus",
-    "locations": [
-      "London, UK",
-      "Nicosia, Cyprus"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "backend and infrastructure expertise",
-      "distributed systems",
-      "APIs",
-      "data infrastructure",
-      "Ruby"
-    ],
-    "posted": "2026-10-29T12:17:53.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:357f816f-6983-4350-8638-9b6a8fd79fda",
-    "companyId": "company_d08a0f0f4eb191e0efb67e32573b80c9",
-    "company": "Wheely",
-    "companyDomain": "wheely.com",
-    "role": "Staff Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/357f816f-6983-4350-8638-9b6a8fd79fda?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A357f816f-6983-4350-8638-9b6a8fd79fda",
-    "location": "Nicosia, Cyprus · London, UK",
-    "locations": [
-      "Nicosia, Cyprus",
-      "London, UK"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "backend architecture",
-      "distributed systems",
-      "infrastructure",
-      "Ruby",
-      "APIs",
-      "data infrastructure"
-    ],
-    "posted": "2026-10-29T12:17:49.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:6e613203-c6ff-4b58-9f4a-aef00fab1ac5",
-    "companyId": "company_5a19888a60b21347de9696e6df7640f3",
-    "company": "planqc",
-    "companyDomain": "planqc.eu",
-    "role": "Principal Compiler Engineer / Tech Lead – LLVM/MLIR",
-    "applyUrl": "https://www.landed.jobs/jobs/6e613203-c6ff-4b58-9f4a-aef00fab1ac5?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A6e613203-c6ff-4b58-9f4a-aef00fab1ac5",
-    "location": "Garching bei München, Germany · Germany",
-    "locations": [
-      "Garching bei München, Germany",
-      "Germany"
-    ],
-    "remote": "hybrid",
-    "region": "world",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "MLIR or xDSL",
-      "LLVM or a comparable SSA-based infrastructure",
-      "GPUs and Optimization"
-    ],
-    "posted": "2026-10-29T08:41:46.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e289c15e-6035-449c-8dc5-3cd74082d337",
-    "companyId": "company_aa24b6d1867f49396574d4b78fa1150f",
-    "company": "Affirm",
-    "companyDomain": "affirm.com",
-    "role": "Manager, Machine Learning Engineering, Checkout",
-    "applyUrl": "https://www.landed.jobs/jobs/e289c15e-6035-449c-8dc5-3cd74082d337?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ae289c15e-6035-449c-8dc5-3cd74082d337",
-    "location": "🌐 Remote (Spain, Poland, UK)",
-    "locations": [
-      "Spain",
-      "Poland",
-      "UK"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "tree-based models, transformers, deep learning, and agentic ML",
-      "hands-on technical leadership while working with our code and architecture"
-    ],
-    "posted": "2026-10-27T13:26:04.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$23.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:14113b67-8c5c-480e-ac7c-0aed1fba6248",
-    "companyId": "company_aa24b6d1867f49396574d4b78fa1150f",
-    "company": "Affirm",
-    "companyDomain": "affirm.com",
-    "role": "Senior Manager, Software Engineering (Card)",
-    "applyUrl": "https://www.landed.jobs/jobs/14113b67-8c5c-480e-ac7c-0aed1fba6248?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A14113b67-8c5c-480e-ac7c-0aed1fba6248",
-    "location": "🌐 Remote (Spain, Poland)",
-    "locations": [
-      "Spain",
-      "Poland"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "AI"
-    ],
-    "posted": "2026-10-27T12:29:34.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$23.9B valuation"
     ]
   }
 ]
