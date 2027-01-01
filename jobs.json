@@ -620,123 +620,30 @@
     ]
   },
   {
-    "dedupeKey": "job:2dc8a3df-522b-4bf5-a2b9-600074698728",
-    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
-    "company": "n8n",
-    "companyDomain": "n8n.io",
-    "role": "Senior Solutions Engineer | West Coast - Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/2dc8a3df-522b-4bf5-a2b9-600074698728?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2dc8a3df-522b-4bf5-a2b9-600074698728",
-    "location": "California, CA +2",
+    "dedupeKey": "job:07047982-065f-4882-85fa-f0b03bc1b972",
+    "companyId": "company_43b21c091454083eead6779f9ff27b44",
+    "company": "Mbodi AI",
+    "companyDomain": "mbodi.ai",
+    "role": "Founding Research Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/07047982-065f-4882-85fa-f0b03bc1b972?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A07047982-065f-4882-85fa-f0b03bc1b972",
+    "location": "New York City, NY",
     "locations": [
-      "California, CA",
-      "Washington, WA",
-      "Texas, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-01T18:42:53.463Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$5.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:0936f617-4c1e-4868-988e-ea176d58e753",
-    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
-    "company": "n8n",
-    "companyDomain": "n8n.io",
-    "role": "Senior Solutions Engineer | East Coast/Central - Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/0936f617-4c1e-4868-988e-ea176d58e753?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0936f617-4c1e-4868-988e-ea176d58e753",
-    "location": "Massachusetts, MA +9",
-    "locations": [
-      "Massachusetts, MA",
-      "Pennsylvania, PA",
-      "Florida, NY",
-      "New York City, NY",
-      "Virginia, VA",
-      "Illinois, IL",
-      "Georgia",
-      "Colorado, CO",
-      "New Jersey, NJ",
-      "North Carolina, NC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-01T18:32:50.694Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$5.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:0fd5d21e-9cb4-4a0b-a927-9323bf5e08b5",
-    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
-    "company": "n8n",
-    "companyDomain": "n8n.io",
-    "role": "Team Lead of FDE - US",
-    "applyUrl": "https://www.landed.jobs/jobs/0fd5d21e-9cb4-4a0b-a927-9323bf5e08b5?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0fd5d21e-9cb4-4a0b-a927-9323bf5e08b5",
-    "location": "🌐 Remote (US, Georgia)",
-    "locations": [
-      "Massachusetts, MA",
-      "California, CA",
-      "Pennsylvania, PA",
-      "Florida, NY",
-      "New York City, NY",
-      "Virginia, VA",
-      "Illinois, IL",
-      "Georgia",
-      "Washington, WA",
-      "Colorado, CO",
-      "New Jersey, NJ",
-      "North Carolina, NC",
-      "Texas, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-01T11:01:59.397Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$5.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f890c3bf-0f9a-4ce3-bbdf-8db30f1e9c11",
-    "companyId": "company_791030f06bdb37522d79660d358d0614",
-    "company": "Azalea Robotics Corporation",
-    "companyDomain": "azalearobotics.com",
-    "role": "Forward Deployed Robotics Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f890c3bf-0f9a-4ce3-bbdf-8db30f1e9c11?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Af890c3bf-0f9a-4ce3-bbdf-8db30f1e9c11",
-    "location": "Berkeley, CA",
-    "locations": [
-      "Berkeley, CA"
+      "New York City, NY"
     ],
     "remote": "",
     "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "entry",
+    "family": "ai_machine_learning",
+    "level": "mid",
     "skills": [
-      "Python"
+      "Python",
+      "LLMs",
+      "agent orchestration",
+      "fine-tuning"
     ],
-    "posted": "2026-12-25T01:10:55.891Z",
+    "posted": "2026-12-30T02:51:26.479Z",
     "companyTier": "B",
     "companyBadges": [
-      "YC S24",
+      "YC P25",
       "Seed"
     ]
   },
@@ -763,6 +670,38 @@
     "companyBadges": [
       "YC F24",
       "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Principal Data Analyst - Risk Product Data",
+    "applyUrl": "https://www.landed.jobs/jobs/9a35f1dd-8cf2-4996-aa20-d90431dc4ab3?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
+    "location": "Riverwoods, IL +3",
+    "locations": [
+      "Riverwoods, IL",
+      "Richmond, VA",
+      "McLean, VA",
+      "Plano, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "R",
+      "Spark",
+      "SQL",
+      "AWS",
+      "Agile"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -1218,6 +1157,57 @@
     ]
   },
   {
+    "dedupeKey": "job:922e2535-c148-4ce7-beab-85db26ab3723",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Audio Software Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/922e2535-c148-4ce7-beab-85db26ab3723?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A922e2535-c148-4ce7-beab-85db26ab3723",
+    "location": "Long Beach, CA",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-23T21:23:46.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:41a22f63-965f-484b-b47f-faabc3c11270",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Site Reliability Engineer, CoreOS",
+    "applyUrl": "https://www.landed.jobs/jobs/41a22f63-965f-484b-b47f-faabc3c11270?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A41a22f63-965f-484b-b47f-faabc3c11270",
+    "location": "Redford, MI",
+    "locations": [
+      "Redford, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "distributed systems",
+      "Kubernetes",
+      "containers",
+      "Terraform",
+      "observability",
+      "Python",
+      "Go",
+      "Kafka"
+    ],
+    "posted": "2026-12-22T18:08:52.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:9fc1168e-bfc9-4a19-96a8-a1531e6c5252",
     "companyId": "company_8e0d9f448540b6c351e7e4f9c6811813",
     "company": "Latitude AI",
@@ -1272,6 +1262,72 @@
     "companyBadges": [
       "Series A"
     ]
+  },
+  {
+    "dedupeKey": "job:41bbdcce-1ea4-4c4b-8dcf-8345c55955e0",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Vehicle Access Embedded Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/41bbdcce-1ea4-4c4b-8dcf-8345c55955e0?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A41bbdcce-1ea4-4c4b-8dcf-8345c55955e0",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-21T15:07:04.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b74c62b4-120b-4d7e-94c9-6303b678ce5d",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Staff Systems Integration Engineer - IVI Software",
+    "applyUrl": "https://www.landed.jobs/jobs/b74c62b4-120b-4d7e-94c9-6303b678ce5d?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3Ab74c62b4-120b-4d7e-94c9-6303b678ce5d",
+    "location": "Long Beach, CA",
+    "locations": [
+      "Long Beach, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "CI/CD"
+    ],
+    "posted": "2026-12-21T15:04:48.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0b3ead15-3d21-4e04-801b-c6c8723f39d1",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Software Test Automation Engineer, OTA",
+    "applyUrl": "https://www.landed.jobs/jobs/0b3ead15-3d21-4e04-801b-c6c8723f39d1?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0b3ead15-3d21-4e04-801b-c6c8723f39d1",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
     "dedupeKey": "job:51d8df3a-fb21-4e65-a8b6-3c0deff8ed70",
@@ -1813,6 +1869,102 @@
     "posted": "2026-12-02T18:30:00.000Z",
     "companyTier": "U",
     "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2dc8a3df-522b-4bf5-a2b9-600074698728",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "Senior Solutions Engineer | West Coast - Remote",
+    "applyUrl": "https://www.landed.jobs/jobs/2dc8a3df-522b-4bf5-a2b9-600074698728?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A2dc8a3df-522b-4bf5-a2b9-600074698728",
+    "location": "California, CA +2",
+    "locations": [
+      "California, CA",
+      "Washington, WA",
+      "Texas, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-01T18:42:53.463Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0936f617-4c1e-4868-988e-ea176d58e753",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "Senior Solutions Engineer | East Coast/Central - Remote",
+    "applyUrl": "https://www.landed.jobs/jobs/0936f617-4c1e-4868-988e-ea176d58e753?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0936f617-4c1e-4868-988e-ea176d58e753",
+    "location": "Massachusetts, MA +9",
+    "locations": [
+      "Massachusetts, MA",
+      "Pennsylvania, PA",
+      "Florida, NY",
+      "New York City, NY",
+      "Virginia, VA",
+      "Illinois, IL",
+      "Georgia",
+      "Colorado, CO",
+      "New Jersey, NJ",
+      "North Carolina, NC"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-01T18:32:50.694Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0fd5d21e-9cb4-4a0b-a927-9323bf5e08b5",
+    "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
+    "company": "n8n",
+    "companyDomain": "n8n.io",
+    "role": "Team Lead of FDE - US",
+    "applyUrl": "https://www.landed.jobs/jobs/0fd5d21e-9cb4-4a0b-a927-9323bf5e08b5?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A0fd5d21e-9cb4-4a0b-a927-9323bf5e08b5",
+    "location": "🌐 Remote (US, Georgia)",
+    "locations": [
+      "Massachusetts, MA",
+      "California, CA",
+      "Pennsylvania, PA",
+      "Florida, NY",
+      "New York City, NY",
+      "Virginia, VA",
+      "Illinois, IL",
+      "Georgia",
+      "Washington, WA",
+      "Colorado, CO",
+      "New Jersey, NJ",
+      "North Carolina, NC",
+      "Texas, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-01T11:01:59.397Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$5.2B valuation"
+    ]
   },
   {
     "dedupeKey": "job:1d66233c-2656-4df5-ad8f-0f4bcec3843d",
@@ -2846,38 +2998,6 @@
     ]
   },
   {
-    "dedupeKey": "job:9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Principal Data Analyst - Risk Product Data",
-    "applyUrl": "https://www.landed.jobs/jobs/9a35f1dd-8cf2-4996-aa20-d90431dc4ab3?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A9a35f1dd-8cf2-4996-aa20-d90431dc4ab3",
-    "location": "Riverwoods, IL +3",
-    "locations": [
-      "Riverwoods, IL",
-      "Richmond, VA",
-      "McLean, VA",
-      "Plano, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "R",
-      "Spark",
-      "SQL",
-      "AWS",
-      "Agile"
-    ],
-    "posted": "2026-11-03T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:a7d642b2-f794-44dc-95b9-4f05367cb9c3",
     "companyId": "company_0e2a4ce2ac3f89ddfa4014619cffe08d",
     "company": "Mass General Brigham",
@@ -2952,59 +3072,6 @@
       "TrueUp Hot 200",
       "$8B valuation"
     ]
-  },
-  {
-    "dedupeKey": "job:6d9f6538-8bd9-4baf-b143-bf42fa281619",
-    "companyId": "company_a0f45038ca7bb9323d9198bf774ee67a",
-    "company": "River AI",
-    "companyDomain": "river.ai",
-    "role": "Security Lead, Product and Infrastructure (InfoSec)",
-    "applyUrl": "https://www.landed.jobs/jobs/6d9f6538-8bd9-4baf-b143-bf42fa281619?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A6d9f6538-8bd9-4baf-b143-bf42fa281619",
-    "location": "Palo Alto, CA",
-    "locations": [
-      "Palo Alto, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "security",
-    "level": "senior",
-    "skills": [
-      "cloud-native, large-scale distributed systems",
-      "container/VM environments",
-      "high-performance compute clusters",
-      "model-weight protection",
-      "secure multi-party compute",
-      "confidential computing",
-      "supply-chain security"
-    ],
-    "posted": "2026-10-31T21:12:01.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:6ff1af6b-9ead-4e8c-b1ca-9111e6c8ecf7",
-    "companyId": "company_37124c51d59fee87296956653c5ca072",
-    "company": "Blue River Technology",
-    "companyDomain": "bluerivertechnology.com",
-    "role": "Radar Perception Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6ff1af6b-9ead-4e8c-b1ca-9111e6c8ecf7?utm_source=github&utm_medium=referral&utm_campaign=github-visa-sponsorship-tech-jobs&utm_content=job%3A6ff1af6b-9ead-4e8c-b1ca-9111e6c8ecf7",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Santa Clara, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "mid",
-    "skills": [
-      "computer vision"
-    ],
-    "posted": "2026-10-31T01:16:32.000Z",
-    "companyTier": "U",
-    "companyBadges": []
   },
   {
     "dedupeKey": "job:4424411c-5996-41a4-b723-f6b126c0a7e4",
